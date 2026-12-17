@@ -1,0 +1,10 @@
+# GitHub Pages: archivos del repositorio que NO se publican en bakemeup.mx.
+# Ojo: siguen siendo visibles en GitHub si el repositorio es público.
+exclude:
+  - AGENTS.md
+  - GEMINI.md
+  - CLAUDE.md
+  - README.md
+  - package.json
+  - tests
+  - .github

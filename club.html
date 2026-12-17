@@ -9,16 +9,44 @@
     <!-- =====================
     SEO & OPEN GRAPH
     ===================== -->
-    <meta name="description" content="Únete al Bake Me Up Club. Obtén tu tarjeta digital de visitas gratis, acumula puntos en cada café y postre, y disfruta de deliciosas recompensas en Puebla.">
-    <meta name="keywords" content="tarjeta de lealtad bake me up, bake me up club, recompensas café puebla, tarjeta digital visitas">
+    <meta name="description" content="Únete al Bake Me Up Club: tarjeta digital gratuita, acumula visitas en cada café y postre, y disfruta recompensas en nuestra cafetería de Puebla.">
     <meta name="author" content="Bake Me Up">
+    <link rel="canonical" href="https://bakemeup.mx/club.html">
 
     <!-- Open Graph / Redes Sociales -->
     <meta property="og:title" content="Bake Me Up Club | Tarjeta Digital de Lealtad">
-    <meta property="og:description" content="Acumula visitas y disfruta de bebidas de cortesía, postres de autor y beneficios exclusivos.">
-    <meta property="og:image" content="https://bakemeup.mx/assets/images/logos/isotipo-verde-535839.png">
+    <meta property="og:description" content="Únete al Bake Me Up Club: tarjeta digital gratuita, acumula visitas en cada café y postre, y disfruta recompensas en nuestra cafetería de Puebla.">
+    <meta property="og:image" content="https://bakemeup.mx/assets/images/og/cafe.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1200">
+    <meta property="og:image:alt" content="Vasos de café para llevar de Bake Me Up">
     <meta property="og:url" content="https://bakemeup.mx/club.html">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Bake Me Up">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Datos estructurados (schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://bakemeup.mx/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Bake Me Up Club",
+          "item": "https://bakemeup.mx/club.html"
+        }
+      ]
+    }
+    </script>
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="assets/images/favicon/favicon.ico">
@@ -34,8 +62,30 @@
 
 <body>
 
-    <!-- Header dinámico -->
-    <div id="header-placeholder"></div>
+    <!-- HEADER: mismo HTML en todas las páginas (lo comprueba npm test) -->
+    <header class="header">
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">
+                <img src="assets/images/logos/logotipo-cafeoscuro-26120f.png" width="1159" height="771" alt="Bake Me Up">
+            </a>
+
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="menu.html" class="nav-link">Menú</a>
+                <a href="custom-cake.html" class="nav-cta">Personaliza tu pastel</a>
+                <a href="club.html" class="nav-link">Bake Me Up Club</a>
+                <a href="about.html" class="nav-link">Nosotras</a>
+            </nav>
+
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
 
     <!-- =====================================================
     1. HERO SECTION: BAKE ME UP CLUB
@@ -43,10 +93,10 @@
     <section class="club-hero">
         <!-- Ilustraciones flotantes decorativas de fondo -->
         <div class="club-hero-bg-shapes" aria-hidden="true">
-            <img src="assets/images/Ilustraciones/fresas.webp" alt="" class="club-float-item c-float-1" decoding="async">
-            <img src="assets/images/Ilustraciones/taza-cafe.webp" alt="" class="club-float-item c-float-2" decoding="async">
-            <img src="assets/images/Ilustraciones/rebanadota-de-pastel.webp" alt="" class="club-float-item c-float-3" decoding="async">
-            <img src="assets/images/Ilustraciones/rol-canela.webp" alt="" class="club-float-item c-float-4" decoding="async">
+            <img src="assets/images/Ilustraciones/fresas.webp" width="295" height="200" alt="" class="club-float-item c-float-1" decoding="async">
+            <img src="assets/images/Ilustraciones/taza-cafe.webp" width="265" height="200" alt="" class="club-float-item c-float-2" decoding="async">
+            <img src="assets/images/Ilustraciones/rebanadota-de-pastel.webp" width="224" height="200" alt="" class="club-float-item c-float-3" decoding="async">
+            <img src="assets/images/Ilustraciones/rol-canela.webp" width="219" height="200" alt="" class="club-float-item c-float-4" decoding="async">
         </div>
 
         <div class="container">
@@ -87,7 +137,7 @@
                             <!-- Cabecera de la tarjeta -->
                             <div class="card-header">
                                 <div class="card-brand">
-                                    <img src="assets/images/logos/isotipo-crema-f5dfac.png" alt="Bake Me Up" class="card-logo" decoding="async">
+                                    <img src="assets/images/logos/isotipo-crema-f5dfac.png" width="1159" height="1159" alt="Bake Me Up" class="card-logo" decoding="async">
                                     <div>
                                         <div class="card-title">Bake Me Up</div>
                                         <div class="card-subtitle">Tarjeta Digital de Visitas</div>
@@ -99,16 +149,16 @@
                             <!-- Grilla interactiva de 10 visitas -->
                             <div class="card-stamps-grid">
                                 <div class="stamp-slot stamped" title="Visita 1">
-                                    <img src="assets/images/Ilustraciones/taza-cafe.webp" alt="Visita 1" decoding="async">
+                                    <img src="assets/images/Ilustraciones/taza-cafe.webp" width="265" height="200" alt="Visita 1" decoding="async">
                                 </div>
                                 <div class="stamp-slot stamped" title="Visita 2">
-                                    <img src="assets/images/Ilustraciones/galleta.webp" alt="Visita 2" decoding="async">
+                                    <img src="assets/images/Ilustraciones/galleta.webp" width="200" height="200" alt="Visita 2" decoding="async">
                                 </div>
                                 <div class="stamp-slot stamped" title="Visita 3">
-                                    <img src="assets/images/Ilustraciones/fresas.webp" alt="Visita 3" decoding="async">
+                                    <img src="assets/images/Ilustraciones/fresas.webp" width="295" height="200" alt="Visita 3" decoding="async">
                                 </div>
                                 <div class="stamp-slot stamped" title="Visita 4">
-                                    <img src="assets/images/Ilustraciones/rebanada-pastel-cereza.webp" alt="Visita 4" decoding="async">
+                                    <img src="assets/images/Ilustraciones/rebanada-pastel-cereza.webp" width="275" height="200" alt="Visita 4" decoding="async">
                                 </div>
                                 <div class="stamp-slot" title="Visita 5">
                                     <span>5</span>
@@ -177,7 +227,7 @@
                 <div class="step-card">
                     <div class="step-number">01</div>
                     <div class="step-icon-wrap">
-                        <img src="assets/images/Ilustraciones/fresas.webp" alt="Inscríbete" loading="lazy" decoding="async">
+                        <img src="assets/images/Ilustraciones/fresas.webp" width="295" height="200" alt="Inscríbete" loading="lazy" decoding="async">
                     </div>
                     <h3 class="step-title">Inscríbete en segundos</h3>
                     <p class="step-desc">
@@ -189,7 +239,7 @@
                 <div class="step-card">
                     <div class="step-number">02</div>
                     <div class="step-icon-wrap">
-                        <img src="assets/images/Ilustraciones/taza-cafe.webp" alt="Paso 2" loading="lazy" decoding="async">
+                        <img src="assets/images/Ilustraciones/taza-cafe.webp" width="265" height="200" alt="Paso 2" loading="lazy" decoding="async">
                     </div>
                     <h3 class="step-title">Muestra tu código QR</h3>
                     <p class="step-desc">
@@ -201,7 +251,7 @@
                 <div class="step-card">
                     <div class="step-number">03</div>
                     <div class="step-icon-wrap">
-                        <img src="assets/images/Ilustraciones/pastel-fancy.webp" alt="Paso 3" loading="lazy" decoding="async">
+                        <img src="assets/images/Ilustraciones/pastel-fancy.webp" width="163" height="200" alt="Paso 3" loading="lazy" decoding="async">
                     </div>
                     <h3 class="step-title">Desbloquea tus recompensas</h3>
                     <p class="step-desc">
@@ -256,7 +306,7 @@
         <div class="container">
             <div class="final-cta-card">
                 <div class="cta-decor-icon">
-                    <img src="assets/images/Ilustraciones/rebanadota-de-pastel.webp" alt="Pastel Bake Me Up" loading="lazy" decoding="async">
+                    <img src="assets/images/Ilustraciones/rebanadota-de-pastel.webp" width="224" height="200" alt="Pastel Bake Me Up" loading="lazy" decoding="async">
                 </div>
                 <h2>¿Listo para comenzar a acumular visitas?</h2>
                 <p>Haz clic en el botón de abajo, completa tu registro en menos de 1 minuto y recibe tu tarjeta digital al instante.</p>
@@ -267,8 +317,80 @@
         </div>
     </section>
 
-    <!-- Footer dinámico -->
-    <div id="footer-placeholder"></div>
+    <!-- FOOTER: mismo HTML en todas las páginas (lo comprueba npm test) -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-section footer-brand">
+                    <img src="assets/images/logos/logotipo-crema-f5dfac.png" width="1159" height="1159" 
+                         alt="Bake Me Up" class="footer-logo">
+
+                    <p class="footer-tagline">
+                        Postres, Pasteles y Café
+                    </p>
+                </div>
+
+
+                <div class="footer-section">
+                    <h4 class="footer-heading-mixed">
+                        <span class="decorative-letter">C</span><span class="heading-text">ontacto</span>
+                    </h4>
+
+                    <p>
+                        <a href="https://wa.me/522213626142" target="_blank" rel="noopener">
+                            +52 1 221 362 6142
+                        </a>
+                    </p>
+
+                    <p class="footer-address">
+                        <a href="https://maps.app.goo.gl/NJ14GSEf7EmWPsYf8" target="_blank" rel="noopener">
+                            Blvd. Municipio Libre 1972,<br>
+                            Ex Hacienda Mayorazgo,<br>
+                            72480 Puebla, Puebla
+                        </a>
+                    </p>
+                </div>
+
+
+                <div class="footer-section footer-hours">
+                    <h4 class="footer-heading-mixed">
+                        <span class="decorative-letter">H</span><span class="heading-text">orarios</span>
+                    </h4>
+
+                    <div class="hours-grid">
+                        <div><strong>Lunes a Viernes</strong></div>
+                        <div>09:00 - 21:00</div>
+
+                        <div><strong>Sábados</strong></div>
+                        <div>9:00 - 19:00</div>
+
+                    </div>
+                </div>
+
+
+                <div class="footer-section">
+
+                    <a href="https://www.instagram.com/bakemeup_mx/" target="_blank" rel="noopener" class="social-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M7.75 2C4.574 2 2 4.574 2 7.75v8.5C2 19.426 4.574 22 7.75 22h8.5C19.426 22 22 19.426 22 16.25v-8.5C22 4.574 19.426 2 16.25 2h-8.5zm0 2h8.5A3.75 3.75 0 0 1 20 7.75v8.5A3.75 3.75 0 0 1 16.25 20h-8.5A3.75 3.75 0 0 1 4 16.25v-8.5A3.75 3.75 0 0 1 7.75 4zm9.5 1.5a.75.75 0 1 0 .75.75.75.75 0 0 0-.75-.75zM12 7a5 5 0 1 0 5 5 5 5 0 0 0-5-5zm0 2a3 3 0 1 1-3 3 3 3 0 0 1 3-3z"/>
+                        </svg>
+                        <span class="social-text">@bakemeup_mx</span>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+                <p>
+                    © 2026 Bake Me Up • Hecho con ❤️
+                </p>
+            </div>
+
+        </div>
+    </footer>
 
     <!-- Scripts -->
     <script src="assets/js/main.js"></script>

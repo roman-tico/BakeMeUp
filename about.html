@@ -5,20 +5,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre nosotras | Bake Me Up</title>
-    
+
     <!-- =====================
     SEO & OPEN GRAPH
     ===================== -->
     <meta name="description" content="Conoce la esencia de Bake Me Up: repostería fina, café de especialidad y una experiencia cálida en Puebla.">
-    <meta name="keywords" content="historia bake me up, cafetería puebla, postres, misión y visión">
     <meta name="author" content="Bake Me Up">
-    
+    <link rel="canonical" href="https://bakemeup.mx/about.html">
+
     <!-- Open Graph / Redes Sociales -->
     <meta property="og:title" content="Sobre nosotras | Bake Me Up">
     <meta property="og:description" content="Conoce la esencia de Bake Me Up: repostería fina, café de especialidad y una experiencia cálida en Puebla.">
-    <meta property="og:image" content="https://bakemeup.mx/assets/images/logos/isotipo-verde-535839.png">
+    <meta property="og:image" content="https://bakemeup.mx/assets/images/og/nosotras.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1200">
+    <meta property="og:image:alt" content="Pastel artesanal con flores de Bake Me Up">
     <meta property="og:url" content="https://bakemeup.mx/about.html">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Bake Me Up">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Datos estructurados (schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://bakemeup.mx/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sobre nosotras",
+          "item": "https://bakemeup.mx/about.html"
+        }
+      ]
+    }
+    </script>
 
     <link rel="icon" type="image/x-icon" href="assets/images/favicon/favicon.ico">
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon/favicon.svg">
@@ -32,22 +60,45 @@
 
 <body>
 
-    <div id="header-placeholder"></div>
+    <!-- HEADER: mismo HTML en todas las páginas (lo comprueba npm test) -->
+    <header class="header">
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">
+                <img src="assets/images/logos/logotipo-cafeoscuro-26120f.png" width="1159" height="771" alt="Bake Me Up">
+            </a>
+
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="menu.html" class="nav-link">Menú</a>
+                <a href="custom-cake.html" class="nav-cta">Personaliza tu pastel</a>
+                <a href="club.html" class="nav-link">Bake Me Up Club</a>
+                <a href="about.html" class="nav-link">Nosotras</a>
+            </nav>
+
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
 
     <!-- =====================
     1. HERO SECTION
     ===================== -->
     <section class="about-hero">
         <div class="about-hero-bg-shapes">
-            <img src="assets/images/Ilustraciones/taza-cafe.webp" alt="" class="floating-illustration float-1" aria-hidden="true" decoding="async">
-            <img src="assets/images/Ilustraciones/rebanada-pastel-cereza.webp" alt="" class="floating-illustration float-2" aria-hidden="true" decoding="async">
-            <img src="assets/images/Ilustraciones/fresas.webp" alt="" class="floating-illustration float-3" aria-hidden="true" decoding="async">
+            <img src="assets/images/Ilustraciones/taza-cafe.webp" width="265" height="200" alt="" class="floating-illustration float-1" aria-hidden="true" decoding="async">
+            <img src="assets/images/Ilustraciones/rebanada-pastel-cereza.webp" width="275" height="200" alt="" class="floating-illustration float-2" aria-hidden="true" decoding="async">
+            <img src="assets/images/Ilustraciones/fresas.webp" width="295" height="200" alt="" class="floating-illustration float-3" aria-hidden="true" decoding="async">
         </div>
         
         <div class="about-hero-content">
             <div class="hero-badge">Refugio Cálido • Café & Repostería Fina</div>
             
-            <img src="assets/images/logos/isotipo-oscuro-26120f.png" 
+            <img src="assets/images/logos/isotipo-oscuro-26120f.png" width="1159" height="1159" 
                  alt="Isotipo Bake Me Up" 
                  class="about-hero-isotipo">
             
@@ -92,12 +143,12 @@
                     <div class="story-collage">
                         <!-- Foto Principal: Pastel Decorado -->
                         <div class="collage-main-frame">
-                            <img src="assets/images/productos/floresrosas.webp" alt="Pastel artesanal Bake Me Up" class="collage-main-img" loading="lazy" decoding="async">
+                            <img src="assets/images/productos/floresrosas.webp" width="1330" height="1330" alt="Pastel artesanal Bake Me Up" class="collage-main-img" loading="lazy" decoding="async">
                         </div>
                         
                         <!-- Foto Secundaria Superpuesta: Café de Especialidad -->
                         <div class="collage-secondary-frame">
-                            <img src="assets/images/productos/Coffee-cup.webp" alt="Café de especialidad Bake Me Up" class="collage-secondary-img" loading="lazy" decoding="async">
+                            <img src="assets/images/productos/Coffee-cup.webp" width="1500" height="1500" alt="Café de especialidad Bake Me Up" class="collage-secondary-img" loading="lazy" decoding="async">
                             <div class="collage-caption">Café de especialidad</div>
                         </div>
 
@@ -253,7 +304,7 @@
     <section class="about-cta">
         <div class="container">
             <div class="about-cta-content">
-                <img src="assets/images/Ilustraciones/batido.webp" alt="" class="cta-illustration" loading="lazy" decoding="async">
+                <img src="assets/images/Ilustraciones/batido.webp" width="91" height="200" alt="" class="cta-illustration" loading="lazy" decoding="async">
                 <h2 class="section-title">
                     <span>H</span>az una <span>p</span>ausa con nosotras
                 </h2>
@@ -268,7 +319,80 @@
         </div>
     </section>
 
-    <div id="footer-placeholder"></div>
+    <!-- FOOTER: mismo HTML en todas las páginas (lo comprueba npm test) -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-section footer-brand">
+                    <img src="assets/images/logos/logotipo-crema-f5dfac.png" width="1159" height="1159" 
+                         alt="Bake Me Up" class="footer-logo">
+
+                    <p class="footer-tagline">
+                        Postres, Pasteles y Café
+                    </p>
+                </div>
+
+
+                <div class="footer-section">
+                    <h4 class="footer-heading-mixed">
+                        <span class="decorative-letter">C</span><span class="heading-text">ontacto</span>
+                    </h4>
+
+                    <p>
+                        <a href="https://wa.me/522213626142" target="_blank" rel="noopener">
+                            +52 1 221 362 6142
+                        </a>
+                    </p>
+
+                    <p class="footer-address">
+                        <a href="https://maps.app.goo.gl/NJ14GSEf7EmWPsYf8" target="_blank" rel="noopener">
+                            Blvd. Municipio Libre 1972,<br>
+                            Ex Hacienda Mayorazgo,<br>
+                            72480 Puebla, Puebla
+                        </a>
+                    </p>
+                </div>
+
+
+                <div class="footer-section footer-hours">
+                    <h4 class="footer-heading-mixed">
+                        <span class="decorative-letter">H</span><span class="heading-text">orarios</span>
+                    </h4>
+
+                    <div class="hours-grid">
+                        <div><strong>Lunes a Viernes</strong></div>
+                        <div>09:00 - 21:00</div>
+
+                        <div><strong>Sábados</strong></div>
+                        <div>9:00 - 19:00</div>
+
+                    </div>
+                </div>
+
+
+                <div class="footer-section">
+
+                    <a href="https://www.instagram.com/bakemeup_mx/" target="_blank" rel="noopener" class="social-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M7.75 2C4.574 2 2 4.574 2 7.75v8.5C2 19.426 4.574 22 7.75 22h8.5C19.426 22 22 19.426 22 16.25v-8.5C22 4.574 19.426 2 16.25 2h-8.5zm0 2h8.5A3.75 3.75 0 0 1 20 7.75v8.5A3.75 3.75 0 0 1 16.25 20h-8.5A3.75 3.75 0 0 1 4 16.25v-8.5A3.75 3.75 0 0 1 7.75 4zm9.5 1.5a.75.75 0 1 0 .75.75.75.75 0 0 0-.75-.75zM12 7a5 5 0 1 0 5 5 5 5 0 0 0-5-5zm0 2a3 3 0 1 1-3 3 3 3 0 0 1 3-3z"/>
+                        </svg>
+                        <span class="social-text">@bakemeup_mx</span>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+                <p>
+                    © 2026 Bake Me Up • Hecho con ❤️
+                </p>
+            </div>
+
+        </div>
+    </footer>
 
     <script src="assets/js/main.js"></script>
 

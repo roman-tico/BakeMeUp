@@ -195,6 +195,14 @@ WELCOME (EDITORIAL)
     margin-bottom: 26px;
 }
 
+.welcome-lema {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.45em;
+    line-height: 1.3;
+    color: var(--crema);
+}
+
 .welcome-text {
     font-size: 20px;
     line-height: 1.8;

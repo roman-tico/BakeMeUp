@@ -5,23 +5,6 @@ const $ = (selector, scope = document) => scope.querySelector(selector);
 const $$ = (selector, scope = document) => scope.querySelectorAll(selector);
 
 // =============================
-// CARGAR COMPONENTES (HEADER / FOOTER)
-// =============================
-async function loadComponent(id, path) {
-    const el = document.getElementById(id);
-    if (!el) return;
-
-    try {
-        const res = await fetch(path);
-        if (res.ok) {
-            el.innerHTML = await res.text();
-        }
-    } catch (err) {
-        console.error("No se pudo cargar:", path, err);
-    }
-}
-
-// =============================
 // MARCAR ENLACE ACTIVO EN NAV
 // =============================
 function initActiveNavLink() {
@@ -190,16 +173,10 @@ function initPreloader() {
 // =============================
 // INIT APP
 // =============================
-document.addEventListener('DOMContentLoaded', async () => {
+document.addEventListener('DOMContentLoaded', () => {
     // Evitar doble inicialización accidental
     if (window.__bmuInitialized) return;
     window.__bmuInitialized = true;
-
-    // Cargar componentes compartidos
-    await Promise.all([
-        loadComponent("header-placeholder", "components/header.html"),
-        loadComponent("footer-placeholder", "components/footer.html")
-    ]);
 
     // Inicializar módulos
     initActiveNavLink();

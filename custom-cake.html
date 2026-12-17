@@ -4,21 +4,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pasteles personalizados | Bake Me Up</title>
+    <title>Pasteles personalizados en Puebla | Bake Me Up</title>
 
     <!-- =====================
     SEO & OPEN GRAPH
     ===================== -->
-    <meta name="description" content="Diseña el pastel de tus sueños con Bake Me Up. Elige tamaño, pan, relleno y cobertura. Cotiza tu pastel personalizado hoy.">
-    <meta name="keywords" content="pasteles personalizados, pasteles de cumpleaños, repostería creativa, cotizar pastel, puebla">
+    <meta name="description" content="Pasteles personalizados en Puebla para cumpleaños, aniversarios y eventos. Cuéntanos tu idea y cotiza por WhatsApp con Bake Me Up.">
     <meta name="author" content="Bake Me Up">
+    <link rel="canonical" href="https://bakemeup.mx/custom-cake.html">
 
     <!-- Open Graph / Redes Sociales -->
-    <meta property="og:title" content="Pasteles personalizados | Bake Me Up">
-    <meta property="og:description" content="Diseña el pastel de tus sueños con Bake Me Up. Elige tamaño, pan, relleno y cobertura.">
-    <meta property="og:image" content="https://bakemeup.mx/assets/images/productos/floresrosas.webp">
+    <meta property="og:title" content="Pasteles personalizados en Puebla | Bake Me Up">
+    <meta property="og:description" content="Pasteles personalizados en Puebla para cumpleaños, aniversarios y eventos. Cuéntanos tu idea y cotiza por WhatsApp con Bake Me Up.">
+    <meta property="og:image" content="https://bakemeup.mx/assets/images/og/pasteles.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1200">
+    <meta property="og:image:alt" content="Pastel personalizado con flores rosas de Bake Me Up">
     <meta property="og:url" content="https://bakemeup.mx/custom-cake.html">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Bake Me Up">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Datos estructurados (schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://bakemeup.mx/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pasteles personalizados",
+          "item": "https://bakemeup.mx/custom-cake.html"
+        }
+      ]
+    }
+    </script>
 
     <!-- =====================
     FAVICON / ICONOS
@@ -38,7 +66,30 @@
 
 <body>
 
-    <div id="header-placeholder"></div>
+    <!-- HEADER: mismo HTML en todas las páginas (lo comprueba npm test) -->
+    <header class="header">
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">
+                <img src="assets/images/logos/logotipo-cafeoscuro-26120f.png" width="1159" height="771" alt="Bake Me Up">
+            </a>
+
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="menu.html" class="nav-link">Menú</a>
+                <a href="custom-cake.html" class="nav-cta">Personaliza tu pastel</a>
+                <a href="club.html" class="nav-link">Bake Me Up Club</a>
+                <a href="about.html" class="nav-link">Nosotras</a>
+            </nav>
+
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
 
     <section class="custom-cakes">
 
@@ -47,21 +98,21 @@
         ===================================================== -->
         <div class="custom-bg-decorations" aria-hidden="true">
             <!-- Zona Hero / Top -->
-            <img src="assets/images/Ilustraciones/fresas.webp" alt="" class="custom-float-item hero-fresas" decoding="async">
-            <img src="assets/images/Ilustraciones/batido.webp" alt="" class="custom-float-item hero-batido" decoding="async">
-            <img src="assets/images/Ilustraciones/galleta.webp" alt="" class="custom-float-item hero-galleta" decoding="async">
+            <img src="assets/images/Ilustraciones/fresas.webp" width="295" height="200" alt="" class="custom-float-item hero-fresas" decoding="async">
+            <img src="assets/images/Ilustraciones/batido.webp" width="91" height="200" alt="" class="custom-float-item hero-batido" decoding="async">
+            <img src="assets/images/Ilustraciones/galleta.webp" width="200" height="200" alt="" class="custom-float-item hero-galleta" decoding="async">
 
             <!-- Zona Bloque 1 -->
-            <img src="assets/images/Ilustraciones/pastel-fancy.webp" alt="" class="custom-float-item b1-pastel" loading="lazy" decoding="async">
-            <img src="assets/images/Ilustraciones/granos-cafe.webp" alt="" class="custom-float-item b1-granos" loading="lazy" decoding="async">
+            <img src="assets/images/Ilustraciones/pastel-fancy.webp" width="163" height="200" alt="" class="custom-float-item b1-pastel" loading="lazy" decoding="async">
+            <img src="assets/images/Ilustraciones/granos-cafe.webp" width="195" height="200" alt="" class="custom-float-item b1-granos" loading="lazy" decoding="async">
 
             <!-- Zona Bloque 2 -->
-            <img src="assets/images/Ilustraciones/rebanadota-de-pastel.webp" alt="" class="custom-float-item b2-rebanada" loading="lazy" decoding="async">
-            <img src="assets/images/Ilustraciones/popsicle.webp" alt="" class="custom-float-item b2-fresas" loading="lazy" decoding="async">
+            <img src="assets/images/Ilustraciones/rebanadota-de-pastel.webp" width="224" height="200" alt="" class="custom-float-item b2-rebanada" loading="lazy" decoding="async">
+            <img src="assets/images/Ilustraciones/popsicle.webp" width="88" height="200" alt="" class="custom-float-item b2-fresas" loading="lazy" decoding="async">
 
             <!-- Zona Bloque 3 -->
-            <img src="assets/images/Ilustraciones/rol-canela.webp" alt="" class="custom-float-item b3-rol" loading="lazy" decoding="async">
-            <img src="assets/images/Ilustraciones/taza-cafe.webp" alt="" class="custom-float-item b3-cafe" loading="lazy" decoding="async">
+            <img src="assets/images/Ilustraciones/rol-canela.webp" width="219" height="200" alt="" class="custom-float-item b3-rol" loading="lazy" decoding="async">
+            <img src="assets/images/Ilustraciones/taza-cafe.webp" width="265" height="200" alt="" class="custom-float-item b3-cafe" loading="lazy" decoding="async">
         </div>
 
         <div class="container custom-content-container">
@@ -86,7 +137,7 @@
             <!-- BLOQUE 1 -->
             <div class="cake-row">
                 <div class="cake-image">
-                    <img src="assets/images/productos/floresrosas.webp" alt="Pastel personalizado con flores rosas - Bake Me Up" decoding="async">
+                    <img src="assets/images/productos/floresrosas.webp" width="1330" height="1330" alt="Pastel personalizado con flores rosas - Bake Me Up" decoding="async">
                 </div>
                 <div class="cake-text">
                     <h3>Diseños únicos</h3>
@@ -100,7 +151,7 @@
             <!-- BLOQUE 2 -->
             <div class="cake-row reverse">
                 <div class="cake-image">
-                    <img src="assets/images/productos/florecitas.webp" alt="Pastel personalizado decorado con florecitas - Bake Me Up" loading="lazy" decoding="async">
+                    <img src="assets/images/productos/florecitas.webp" width="1431" height="1431" alt="Pastel personalizado decorado con florecitas - Bake Me Up" loading="lazy" decoding="async">
                 </div>
                 <div class="cake-text">
                     <h3>Sabores que enamoran</h3>
@@ -114,7 +165,7 @@
             <!-- BLOQUE 3 -->
             <div class="cake-row">
                 <div class="cake-image">
-                    <img src="assets/images/productos/floresoscuras.webp" alt="Pastel personalizado con flores oscuras - Bake Me Up" loading="lazy" decoding="async">
+                    <img src="assets/images/productos/floresoscuras.webp" width="1407" height="1407" alt="Pastel personalizado con flores oscuras - Bake Me Up" loading="lazy" decoding="async">
                 </div>
                 <div class="cake-text">
                     <h3>Hecho especialmente para ti</h3>
@@ -141,7 +192,80 @@
 
     </section>
 
-    <div id="footer-placeholder"></div>
+    <!-- FOOTER: mismo HTML en todas las páginas (lo comprueba npm test) -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-section footer-brand">
+                    <img src="assets/images/logos/logotipo-crema-f5dfac.png" width="1159" height="1159" 
+                         alt="Bake Me Up" class="footer-logo">
+
+                    <p class="footer-tagline">
+                        Postres, Pasteles y Café
+                    </p>
+                </div>
+
+
+                <div class="footer-section">
+                    <h4 class="footer-heading-mixed">
+                        <span class="decorative-letter">C</span><span class="heading-text">ontacto</span>
+                    </h4>
+
+                    <p>
+                        <a href="https://wa.me/522213626142" target="_blank" rel="noopener">
+                            +52 1 221 362 6142
+                        </a>
+                    </p>
+
+                    <p class="footer-address">
+                        <a href="https://maps.app.goo.gl/NJ14GSEf7EmWPsYf8" target="_blank" rel="noopener">
+                            Blvd. Municipio Libre 1972,<br>
+                            Ex Hacienda Mayorazgo,<br>
+                            72480 Puebla, Puebla
+                        </a>
+                    </p>
+                </div>
+
+
+                <div class="footer-section footer-hours">
+                    <h4 class="footer-heading-mixed">
+                        <span class="decorative-letter">H</span><span class="heading-text">orarios</span>
+                    </h4>
+
+                    <div class="hours-grid">
+                        <div><strong>Lunes a Viernes</strong></div>
+                        <div>09:00 - 21:00</div>
+
+                        <div><strong>Sábados</strong></div>
+                        <div>9:00 - 19:00</div>
+
+                    </div>
+                </div>
+
+
+                <div class="footer-section">
+
+                    <a href="https://www.instagram.com/bakemeup_mx/" target="_blank" rel="noopener" class="social-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M7.75 2C4.574 2 2 4.574 2 7.75v8.5C2 19.426 4.574 22 7.75 22h8.5C19.426 22 22 19.426 22 16.25v-8.5C22 4.574 19.426 2 16.25 2h-8.5zm0 2h8.5A3.75 3.75 0 0 1 20 7.75v8.5A3.75 3.75 0 0 1 16.25 20h-8.5A3.75 3.75 0 0 1 4 16.25v-8.5A3.75 3.75 0 0 1 7.75 4zm9.5 1.5a.75.75 0 1 0 .75.75.75.75 0 0 0-.75-.75zM12 7a5 5 0 1 0 5 5 5 5 0 0 0-5-5zm0 2a3 3 0 1 1-3 3 3 3 0 0 1 3-3z"/>
+                        </svg>
+                        <span class="social-text">@bakemeup_mx</span>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+                <p>
+                    © 2026 Bake Me Up • Hecho con ❤️
+                </p>
+            </div>
+
+        </div>
+    </footer>
 
     <script src="assets/js/main.js"></script>
 

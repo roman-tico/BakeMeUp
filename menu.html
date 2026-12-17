@@ -3,22 +3,901 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menú | Bake Me Up</title>
+    <title>Menú de bebidas y café en Puebla | Bake Me Up</title>
 
     <!-- =====================
     SEO & OPEN GRAPH
     ===================== -->
-    <meta name="description" content="Explora nuestro menú: bebidas calientes, frappés, pasteles, tartas y repostería artesanal en Puebla.">
-    <meta name="keywords" content="menú cafetería, menú bake me up, precios pasteles, bebidas, repostería fina, puebla">
+    <meta name="description" content="Menú de bebidas de Bake Me Up en Puebla, con precios: café caliente y frío, matcha, chai, taro, limonadas, frappés y smoothies de proteína.">
     <meta name="author" content="Bake Me Up">
-    
+    <link rel="canonical" href="https://bakemeup.mx/menu.html">
+
     <!-- Open Graph / Redes Sociales -->
-    <meta property="og:title" content="Menú | Bake Me Up">
-    <meta property="og:description" content="Explora nuestro menú: bebidas calientes, frappés, pasteles, tartas y repostería artesanal.">
-    <meta property="og:image" content="https://bakemeup.mx/assets/images/logos/isotipo-verde-535839.png">
+    <meta property="og:title" content="Menú de bebidas y café en Puebla | Bake Me Up">
+    <meta property="og:description" content="Menú de bebidas de Bake Me Up en Puebla, con precios: café caliente y frío, matcha, chai, taro, limonadas, frappés y smoothies de proteína.">
+    <meta property="og:image" content="https://bakemeup.mx/assets/images/og/cafe.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1200">
+    <meta property="og:image:alt" content="Vasos de café para llevar de Bake Me Up">
     <meta property="og:url" content="https://bakemeup.mx/menu.html">
     <meta property="og:type" content="website">
-    
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Bake Me Up">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Datos estructurados (schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Menu",
+      "@id": "https://bakemeup.mx/menu.html#menu",
+      "name": "Menú de bebidas de Bake Me Up",
+      "url": "https://bakemeup.mx/menu.html",
+      "inLanguage": "es-MX",
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "Caffeine Club",
+          "hasMenuSection": [
+            {
+              "@type": "MenuSection",
+              "name": "Caliente",
+              "hasMenuItem": [
+                {
+                  "@type": "MenuItem",
+                  "name": "Americano",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "48",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "56",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Cappuccino",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "77",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "90",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Latte",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "72",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "86",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Flat white",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "60",
+                      "priceCurrency": "MXN"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Espresso",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "35",
+                      "priceCurrency": "MXN"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Espresso doble",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "45",
+                      "priceCurrency": "MXN"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Caramel",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "80",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "100",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "95",
+                      "priceCurrency": "MXN",
+                      "name": "Chico, sin azúcar"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "105",
+                      "priceCurrency": "MXN",
+                      "name": "Grande, sin azúcar"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Latte de vainilla",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "84",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "100",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "MenuSection",
+              "name": "Frío",
+              "hasMenuItem": [
+                {
+                  "@type": "MenuItem",
+                  "name": "Americano",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "48",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "56",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Cappuccino",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "77",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "90",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Caramel",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "80",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "100",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "95",
+                      "priceCurrency": "MXN",
+                      "name": "Chico, sin azúcar"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "105",
+                      "priceCurrency": "MXN",
+                      "name": "Grande, sin azúcar"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Latte",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "72",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "86",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Baked cinnamon",
+                  "description": "Latte de rol de canela",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "80",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "98",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Latte de vainilla",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "84",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "100",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Latte de cítricos",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "86",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "107",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Americano de cítricos",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "76",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "97",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "No Coffee Club",
+          "hasMenuSection": [
+            {
+              "@type": "MenuSection",
+              "name": "Caliente",
+              "hasMenuItem": [
+                {
+                  "@type": "MenuItem",
+                  "name": "Matcha latte",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "72",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "95",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Taro",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "80",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "98",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Chai latte",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "85",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "105",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "92",
+                      "priceCurrency": "MXN",
+                      "name": "Chico, sin azúcar"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "110",
+                      "priceCurrency": "MXN",
+                      "name": "Grande, sin azúcar"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Dirty chai",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "95",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "115",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "105",
+                      "priceCurrency": "MXN",
+                      "name": "Chico, sin azúcar"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "125",
+                      "priceCurrency": "MXN",
+                      "name": "Grande, sin azúcar"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "MenuSection",
+              "name": "Frío",
+              "hasMenuItem": [
+                {
+                  "@type": "MenuItem",
+                  "name": "Blueberry & lychee cloud",
+                  "description": "Bebida de blueberry + foam de litchi",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "97",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "127",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Matcha latte",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "72",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "95",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Cold foam coconut matcha",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "78",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "98",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Cold foam strawberry matcha",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "80",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "105",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Coconut blue matcha",
+                  "description": "Leche de coco + matcha + matcha azul",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "108",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "128",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Taro",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "80",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "98",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Cold foam strawberry taro",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "86",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "106",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Chai latte",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "85",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "105",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "92",
+                      "priceCurrency": "MXN",
+                      "name": "Chico, sin azúcar"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "110",
+                      "priceCurrency": "MXN",
+                      "name": "Grande, sin azúcar"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Dirty chai",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "95",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "115",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "105",
+                      "priceCurrency": "MXN",
+                      "name": "Chico, sin azúcar"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "125",
+                      "priceCurrency": "MXN",
+                      "name": "Grande, sin azúcar"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Lavender baby",
+                  "description": "Lavanda + fresa + leche",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "72",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "96",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Fuel Club",
+          "hasMenuSection": [
+            {
+              "@type": "MenuSection",
+              "name": "Limonadas",
+              "hasMenuItem": [
+                {
+                  "@type": "MenuItem",
+                  "name": "Limonada de maracuyá",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "52",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "66",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Limonada de fresa",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "52",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "66",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Limonada de blueberry",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "52",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "66",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Limonada de mango",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "52",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "66",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Limonada de té negro",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "50",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "63",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "MenuSection",
+              "name": "Frappé",
+              "hasMenuItem": [
+                {
+                  "@type": "MenuItem",
+                  "name": "Frappé de limón y coco",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "80",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "105",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Blackberry yogurt",
+                  "description": "Frappé de yogurt y moras",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "90",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "110",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "MenuSection",
+              "name": "Smoothies de proteína",
+              "hasMenuItem": [
+                {
+                  "@type": "MenuItem",
+                  "name": "Espresso banana",
+                  "description": "Proteína + plátano + espresso + leche",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "90",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "110",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Berries & banana",
+                  "description": "Proteína + plátano + frutos rojos + leche",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "84",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "96",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                },
+                {
+                  "@type": "MenuItem",
+                  "name": "Vanilla bean & peanut butter",
+                  "description": "Proteína + plátano + crema de cacahuate + vainilla + leche",
+                  "offers": [
+                    {
+                      "@type": "Offer",
+                      "price": "86",
+                      "priceCurrency": "MXN",
+                      "name": "Chico"
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "98",
+                      "priceCurrency": "MXN",
+                      "name": "Grande"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://bakemeup.mx/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Menú",
+          "item": "https://bakemeup.mx/menu.html"
+        }
+      ]
+    }
+    </script>
+
     <!-- =====================
     FAVICON / ICONOS
     ===================== -->
@@ -28,305 +907,472 @@
     <link rel="apple-touch-icon" href="assets/images/favicon/apple-touch-icon.png">
     <link rel="manifest" href="assets/images/favicon/site.webmanifest">
     
-    <style>
-        @font-face {
-            font-family: 'Armany';
-            src: url('assets/fonts/Armany-Regular.woff2') format('woff2');
-            font-weight: normal;
-            font-style: normal;
-            font-display: swap;
-        }
-
-        :root {
-            --verde-oliva: #535839;
-            --dorado: #d0bb7d;
-            --cafe-oscuro: #26120f;
-            --crema: #f5dfac;
-            --blanco: #ffffff;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            -webkit-tap-highlight-color: transparent;
-        }
-
-        html, body {
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-            font-family: 'Armany', Georgia, serif;
-            background-color: var(--cafe-oscuro);
-            color: var(--cafe-oscuro);
-        }
-
-        .menu-layout {
-            display: flex;
-            flex-direction: column;
-            width: 100%;
-            height: 100vh;
-            height: 100dvh;
-        }
-
-        /* Barra Superior de Navegación Bake Me Up */
-        .menu-topbar {
-            height: 62px;
-            background-color: var(--blanco);
-            border-bottom: 1px solid rgba(38, 18, 15, 0.1);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 20px;
-            z-index: 10;
-            flex-shrink: 0;
-            box-shadow: 0 2px 12px rgba(38, 18, 15, 0.08);
-        }
-
-        .topbar-back {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            color: var(--cafe-oscuro);
-            text-decoration: none;
-            font-size: 15px;
-            font-weight: 600;
-            padding: 8px 14px;
-            border-radius: 30px;
-            transition: all 0.25s ease;
-        }
-
-        .topbar-back:hover {
-            background-color: rgba(83, 88, 57, 0.1);
-            color: var(--verde-oliva);
-        }
-
-        .topbar-brand {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-            color: var(--cafe-oscuro);
-            font-size: 18px;
-            font-weight: 700;
-        }
-
-        .topbar-brand img {
-            height: 36px;
-            width: auto;
-        }
-
-        .topbar-action {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background-color: var(--verde-oliva);
-            color: var(--blanco);
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: 600;
-            padding: 8px 18px;
-            border-radius: 30px;
-            transition: all 0.25s ease;
-        }
-
-        .topbar-action:hover {
-            background-color: var(--cafe-oscuro);
-        }
-
-        /* IFRAME - Visor para escritorio */
-        iframe {
-            width: 100%;
-            flex: 1;
-            border: none;
-            display: block;
-            background-color: #323639;
-        }
-
-        /* PANTALLA MÓVIL - Elegante y con controles de respaldo */
-        .mobile-menu-screen {
-            display: none;
-            width: 100%;
-            flex: 1;
-            background-color: var(--crema);
-            justify-content: center;
-            align-items: center;
-            flex-direction: column;
-            text-align: center;
-            padding: 24px;
-        }
-
-        .mobile-menu-screen.active {
-            display: flex;
-        }
-
-        .mobile-card {
-            background-color: var(--blanco);
-            border: 2px solid var(--dorado);
-            border-radius: 24px;
-            padding: 36px 24px;
-            max-width: 360px;
-            width: 100%;
-            box-shadow: 0 16px 36px rgba(38, 18, 15, 0.12);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 16px;
-        }
-
-        .mobile-card-logo {
-            width: 72px;
-            height: auto;
-        }
-
-        .mobile-card h1 {
-            font-size: 28px;
-            color: var(--cafe-oscuro);
-            font-weight: 700;
-            line-height: 1.2;
-        }
-
-        .loading-text {
-            font-size: 16px;
-            color: var(--cafe-oscuro);
-            opacity: 0.85;
-            line-height: 1.5;
-        }
-
-        .spinner {
-            width: 42px;
-            height: 42px;
-            border: 3.5px solid rgba(83, 88, 57, 0.2);
-            border-top-color: var(--verde-oliva);
-            border-radius: 50%;
-            animation: spin 0.9s linear infinite;
-            margin: 4px 0;
-        }
-
-        .spinner.hidden {
-            display: none;
-        }
-
-        .mobile-actions {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            width: 100%;
-            margin-top: 6px;
-        }
-
-        .btn-open-pdf {
-            display: inline-block;
-            width: 100%;
-            padding: 14px 24px;
-            background-color: var(--verde-oliva);
-            color: var(--blanco);
-            text-decoration: none;
-            font-size: 16px;
-            font-weight: 600;
-            border-radius: 50px;
-            box-shadow: 0 6px 18px rgba(83, 88, 57, 0.25);
-        }
-
-        .btn-back-home {
-            display: inline-block;
-            width: 100%;
-            padding: 12px 24px;
-            background-color: transparent;
-            color: var(--cafe-oscuro);
-            border: 1.5px solid rgba(38, 18, 15, 0.25);
-            text-decoration: none;
-            font-size: 15px;
-            font-weight: 600;
-            border-radius: 50px;
-        }
-
-        @keyframes spin {
-            to { transform: rotate(360deg); }
-        }
-
-        @media (max-width: 600px) {
-            .menu-topbar {
-                padding: 0 12px;
-                height: 56px;
-            }
-            .topbar-brand span {
-                display: none;
-            }
-            .topbar-back, .topbar-action {
-                font-size: 13px;
-                padding: 7px 12px;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/menu.css">
 </head>
 <body>
-    <div class="menu-layout">
-        <!-- Barra superior de navegación -->
-        <header class="menu-topbar">
-            <a href="index.html" class="topbar-back">← Volver al inicio</a>
-            <a href="index.html" class="topbar-brand" aria-label="Bake Me Up Inicio">
-                <img src="assets/images/logos/isotipo-oscuro-26120f.png" alt="Bake Me Up">
-                <span>Menú Bake Me Up</span>
-            </a>
-            <a href="assets/documents/menu.pdf" target="_blank" rel="noopener" class="topbar-action">
-                Abrir PDF ↗
-            </a>
-        </header>
 
-        <!-- IFRAME para desktop -->
-        <iframe id="pdf-viewer" src="assets/documents/menu.pdf" title="Menú Bake me up"></iframe>
-        
-        <!-- Pantalla para móvil con botones de acción de respaldo -->
-        <div class="mobile-menu-screen" id="loading">
-            <div class="mobile-card">
-                <img src="assets/images/logos/isotipo-oscuro-26120f.png" alt="Bake Me Up" class="mobile-card-logo">
-                <h1>Menú Digital</h1>
-                <div class="spinner" id="menu-spinner"></div>
-                <p class="loading-text" id="menu-status-text">Abriendo nuestro menú de temporada...</p>
-                <div class="mobile-actions">
-                    <a href="assets/documents/menu.pdf" class="btn-open-pdf">Ver Menú (PDF)</a>
-                    <a href="index.html" class="btn-back-home">← Regresar a Inicio</a>
+    <!-- HEADER: mismo HTML en todas las páginas (lo comprueba npm test) -->
+    <header class="header">
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">
+                <img src="assets/images/logos/logotipo-cafeoscuro-26120f.png" width="1159" height="771" alt="Bake Me Up">
+            </a>
+
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="menu.html" class="nav-link">Menú</a>
+                <a href="custom-cake.html" class="nav-cta">Personaliza tu pastel</a>
+                <a href="club.html" class="nav-link">Bake Me Up Club</a>
+                <a href="about.html" class="nav-link">Nosotras</a>
+            </nav>
+
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+    <main class="menu-page">
+        <section class="menu-hero">
+            <div class="container">
+                <h1 class="section-title">Menú de bebidas</h1>
+                <p class="menu-hero-texto">
+                    Café de especialidad, matcha, chai, limonadas, frappés y smoothies de proteína
+                    en Ex Hacienda Mayorazgo, Puebla. Precios en pesos mexicanos.
+                </p>
+                <nav class="menu-indice" aria-label="Secciones del menú">
+                    <a href="#caffeine-club">Caffeine Club</a>
+                    <a href="#no-coffee-club">No Coffee Club</a>
+                    <a href="#fuel-club">Fuel Club</a>
+                </nav>
+            </div>
+        </section>
+
+        <div class="container menu-contenido">
+            <section class="menu-seccion" id="caffeine-club" aria-labelledby="titulo-caffeine-club">
+                <h2 id="titulo-caffeine-club" class="menu-seccion-titulo">Caffeine Club</h2>
+                <p class="menu-seccion-intro">Café de especialidad, caliente o frío.</p>
+                <div class="menu-grupos">
+                    <div class="menu-grupo">
+                        <h3>Caliente</h3>
+                        <ul class="menu-lista">
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Americano</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $48</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $56</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Cappuccino</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $77</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $90</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Latte</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $72</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $86</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Flat white</span>
+                                    <span class="menu-precios menu-precio-unico"><span class="menu-precio">$60</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Espresso</span>
+                                    <span class="menu-precios menu-precio-unico"><span class="menu-precio">$35</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Espresso doble</span>
+                                    <span class="menu-precios menu-precio-unico"><span class="menu-precio">$45</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Caramel</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $80</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $100</span></span>
+                                </div>
+                                <div class="menu-linea menu-opcion">
+                                    <span>Opción sin azúcar</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $95</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $105</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Latte de vainilla</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $84</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $100</span></span>
+                                </div>
+                                <div class="menu-linea menu-opcion">
+                                    <span>Opción sin azúcar</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="menu-grupo">
+                        <h3>Frío</h3>
+                        <ul class="menu-lista">
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Americano</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $48</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $56</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Cappuccino</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $77</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $90</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Caramel</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $80</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $100</span></span>
+                                </div>
+                                <div class="menu-linea menu-opcion">
+                                    <span>Opción sin azúcar</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $95</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $105</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Latte</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $72</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $86</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Baked cinnamon</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $80</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $98</span></span>
+                                </div>
+                                <p class="menu-descripcion">Latte de rol de canela</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Latte de vainilla</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $84</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $100</span></span>
+                                </div>
+                                <div class="menu-linea menu-opcion">
+                                    <span>Opción sin azúcar</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Latte de cítricos</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $86</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $107</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Americano de cítricos</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $76</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $97</span></span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section class="menu-seccion" id="no-coffee-club" aria-labelledby="titulo-no-coffee-club">
+                <h2 id="titulo-no-coffee-club" class="menu-seccion-titulo">No Coffee Club</h2>
+                <p class="menu-seccion-intro">Matcha, taro, chai y otras bebidas.</p>
+                <div class="menu-grupos">
+                    <div class="menu-grupo">
+                        <h3>Caliente</h3>
+                        <ul class="menu-lista">
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Matcha latte</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $72</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $95</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Taro</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $80</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $98</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Chai latte</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $85</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $105</span></span>
+                                </div>
+                                <div class="menu-linea menu-opcion">
+                                    <span>Opción sin azúcar</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $92</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $110</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Dirty chai</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $95</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $115</span></span>
+                                </div>
+                                <div class="menu-linea menu-opcion">
+                                    <span>Opción sin azúcar</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $105</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $125</span></span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="menu-grupo">
+                        <h3>Frío</h3>
+                        <ul class="menu-lista">
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Blueberry &amp; lychee cloud</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $97</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $127</span></span>
+                                </div>
+                                <p class="menu-descripcion">Bebida de blueberry + foam de litchi</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Matcha latte</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $72</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $95</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Cold foam coconut matcha</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $78</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $98</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Cold foam strawberry matcha</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $80</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $105</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Coconut blue matcha</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $108</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $128</span></span>
+                                </div>
+                                <p class="menu-descripcion">Leche de coco + matcha + matcha azul</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Taro</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $80</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $98</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Cold foam strawberry taro</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $86</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $106</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Chai latte</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $85</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $105</span></span>
+                                </div>
+                                <div class="menu-linea menu-opcion">
+                                    <span>Opción sin azúcar</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $92</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $110</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Dirty chai</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $95</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $115</span></span>
+                                </div>
+                                <div class="menu-linea menu-opcion">
+                                    <span>Opción sin azúcar</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $105</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $125</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Lavender baby</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $72</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $96</span></span>
+                                </div>
+                                <p class="menu-descripcion">Lavanda + fresa + leche</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section class="menu-seccion" id="fuel-club" aria-labelledby="titulo-fuel-club">
+                <h2 id="titulo-fuel-club" class="menu-seccion-titulo">Fuel Club</h2>
+                <p class="menu-seccion-intro">Limonadas, frappés y smoothies de proteína.</p>
+                <div class="menu-grupos">
+                    <div class="menu-grupo">
+                        <h3>Limonadas</h3>
+                        <ul class="menu-lista">
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Limonada de maracuyá</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $52</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $66</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Limonada de fresa</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $52</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $66</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Limonada de blueberry</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $52</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $66</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Limonada de mango</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $52</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $66</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Limonada de té negro</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $50</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $63</span></span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="menu-grupo">
+                        <h3>Frappé</h3>
+                        <ul class="menu-lista">
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Frappé de limón y coco</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $80</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $105</span></span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Blackberry yogurt</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $90</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $110</span></span>
+                                </div>
+                                <p class="menu-descripcion">Frappé de yogurt y moras</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="menu-grupo">
+                        <h3>Smoothies de proteína</h3>
+                        <ul class="menu-lista">
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Espresso banana</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $90</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $110</span></span>
+                                </div>
+                                <p class="menu-descripcion">Proteína + plátano + espresso + leche</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Berries &amp; banana</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $84</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $96</span></span>
+                                </div>
+                                <p class="menu-descripcion">Proteína + plátano + frutos rojos + leche</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-linea">
+                                    <span class="menu-nombre">Vanilla bean &amp; peanut butter</span>
+                                    <span class="menu-precios"><span class="menu-precio"><span class="menu-tamano">Chico</span> $86</span> <span class="menu-precio"><span class="menu-tamano">Grande</span> $98</span></span>
+                                </div>
+                                <p class="menu-descripcion">Proteína + plátano + crema de cacahuate + vainilla + leche</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section class="menu-cierre">
+            <div class="container">
+                <p>¿Buscas un pastel? Lo diseñamos contigo.</p>
+                <div class="menu-acciones">
+                    <a href="custom-cake.html" class="btn-primary">Personaliza tu pastel</a>
+                    <a href="assets/documents/menu.pdf" class="btn-secondary" target="_blank" rel="noopener">Descargar menú en PDF</a>
                 </div>
             </div>
+        </section>
+    </main>
+
+    <!-- FOOTER: mismo HTML en todas las páginas (lo comprueba npm test) -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-section footer-brand">
+                    <img src="assets/images/logos/logotipo-crema-f5dfac.png" width="1159" height="1159" 
+                         alt="Bake Me Up" class="footer-logo">
+
+                    <p class="footer-tagline">
+                        Postres, Pasteles y Café
+                    </p>
+                </div>
+
+
+                <div class="footer-section">
+                    <h4 class="footer-heading-mixed">
+                        <span class="decorative-letter">C</span><span class="heading-text">ontacto</span>
+                    </h4>
+
+                    <p>
+                        <a href="https://wa.me/522213626142" target="_blank" rel="noopener">
+                            +52 1 221 362 6142
+                        </a>
+                    </p>
+
+                    <p class="footer-address">
+                        <a href="https://maps.app.goo.gl/NJ14GSEf7EmWPsYf8" target="_blank" rel="noopener">
+                            Blvd. Municipio Libre 1972,<br>
+                            Ex Hacienda Mayorazgo,<br>
+                            72480 Puebla, Puebla
+                        </a>
+                    </p>
+                </div>
+
+
+                <div class="footer-section footer-hours">
+                    <h4 class="footer-heading-mixed">
+                        <span class="decorative-letter">H</span><span class="heading-text">orarios</span>
+                    </h4>
+
+                    <div class="hours-grid">
+                        <div><strong>Lunes a Viernes</strong></div>
+                        <div>09:00 - 21:00</div>
+
+                        <div><strong>Sábados</strong></div>
+                        <div>9:00 - 19:00</div>
+
+                    </div>
+                </div>
+
+
+                <div class="footer-section">
+
+                    <a href="https://www.instagram.com/bakemeup_mx/" target="_blank" rel="noopener" class="social-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M7.75 2C4.574 2 2 4.574 2 7.75v8.5C2 19.426 4.574 22 7.75 22h8.5C19.426 22 22 19.426 22 16.25v-8.5C22 4.574 19.426 2 16.25 2h-8.5zm0 2h8.5A3.75 3.75 0 0 1 20 7.75v8.5A3.75 3.75 0 0 1 16.25 20h-8.5A3.75 3.75 0 0 1 4 16.25v-8.5A3.75 3.75 0 0 1 7.75 4zm9.5 1.5a.75.75 0 1 0 .75.75.75.75 0 0 0-.75-.75zM12 7a5 5 0 1 0 5 5 5 5 0 0 0-5-5zm0 2a3 3 0 1 1-3 3 3 3 0 0 1 3-3z"/>
+                        </svg>
+                        <span class="social-text">@bakemeup_mx</span>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+                <p>
+                    © 2026 Bake Me Up • Hecho con ❤️
+                </p>
+            </div>
+
         </div>
-    </div>
+    </footer>
 
-    <script>
-        function isMobile() {
-            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-        }
-
-        function setReadyState() {
-            var spinner = document.getElementById('menu-spinner');
-            var statusText = document.getElementById('menu-status-text');
-            if (spinner) spinner.classList.add('hidden');
-            if (statusText) {
-                statusText.textContent = 'Explora nuestras bebidas calientes, frappés y repostería artesanal.';
-            }
-        }
-
-        if (isMobile()) {
-            document.getElementById('loading').classList.add('active');
-            document.getElementById('pdf-viewer').style.display = 'none';
-
-            // Si el usuario vuelve con el botón "Atrás", quitar el spinner infinito
-            window.addEventListener('pageshow', function(event) {
-                if (event.persisted || sessionStorage.getItem('bmu_menu_opened') === '1') {
-                    setReadyState();
-                }
-            });
-
-            if (sessionStorage.getItem('bmu_menu_opened') !== '1') {
-                setTimeout(function() {
-                    sessionStorage.setItem('bmu_menu_opened', '1');
-                    window.location.href = 'assets/documents/menu.pdf';
-                    setTimeout(setReadyState, 1200);
-                }, 400);
-            } else {
-                setReadyState();
-            }
-        }
-    </script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>

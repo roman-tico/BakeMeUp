@@ -72,6 +72,12 @@ body.menu-open {
     overflow: hidden;
 }
 
+/* Los <img> llevan width/height en el HTML para reservar su espacio al cargar;
+   el CSS de cada página sigue mandando sobre el tamaño final. */
+img {
+    height: auto;
+}
+
 /* Contenedor centralizado del sitio */
 .container {
     max-width: 1200px;
