@@ -141,7 +141,7 @@ HERO
     max-width: 680px;
     width: 100%;
     padding: 20px;
-    animation: fadeInUp 1.2s ease;
+    animation: fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -357,6 +357,8 @@ VISÍTANOS
     height: 270px;
     border: none;
     display: block;
+    /* Tono cálido y sobrio para que el mapa combine con la marca */
+    filter: grayscale(0.35) sepia(0.12);
 }
 
 .visit-info {
@@ -396,7 +398,7 @@ VISÍTANOS
     background-color: rgba(255, 255, 255, 0.16);
     color: var(--blanco);
     border: 1.5px solid rgba(255, 255, 255, 0.65);
-    border-radius: 50px;
+    border-radius: 10px;
     text-decoration: none;
     font-size: 16px;
     font-weight: 600;

@@ -64,7 +64,7 @@ body {
     font-family: 'Armany', Georgia, serif;
     color: var(--cafe-oscuro);
     background-color: var(--blanco);
-    line-height: 1.8;
+    line-height: 1.7;
     overflow-x: hidden;
 }
 
@@ -183,7 +183,7 @@ img {
     font-size: 16px;
     font-weight: 600;
     padding: 9px 22px;
-    border-radius: 30px;
+    border-radius: 10px;
     letter-spacing: 0.6px;
     transition: all 0.3s ease;
 }
@@ -210,15 +210,15 @@ img {
     font-size: 15px;
     font-weight: 600;
     letter-spacing: 0.5px;
-    border-radius: 50px;
+    border-radius: 10px;
     transition: all 0.4s ease;
-    box-shadow: 0 4px 20px rgba(83, 88, 57, 0.25);
+    box-shadow: 0 2px 10px rgba(83, 88, 57, 0.16);
 }
 
 .btn-primary:hover {
     background-color: var(--cafe-oscuro);
     transform: translateY(-2px);
-    box-shadow: 0 8px 30px rgba(38, 18, 15, 0.3);
+    box-shadow: 0 6px 18px rgba(38, 18, 15, 0.18);
 }
 
 .btn-secondary {
@@ -230,8 +230,8 @@ img {
     font-size: 15px;
     font-weight: 600;
     letter-spacing: 0.5px;
-    border: 2px solid var(--verde-oliva);
-    border-radius: 50px;
+    border: 1.5px solid var(--verde-oliva);
+    border-radius: 10px;
     transition: all 0.4s ease;
 }
 
@@ -313,7 +313,16 @@ h3 {
 }
 
 .address-icon {
+    display: inline-flex;
+    vertical-align: -3px;
     margin-right: 6px;
+    color: var(--dorado);
+}
+
+/* Íconos de línea (sustituyen a los emojis) */
+.line-icon {
+    display: block;
+    flex-shrink: 0;
 }
 
 

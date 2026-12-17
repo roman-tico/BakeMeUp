@@ -162,7 +162,7 @@
     background-color: var(--verde-oliva);
     color: var(--blanco);
     padding: 16px 36px;
-    border-radius: 50px;
+    border-radius: 10px;
     font-family: 'Armany', Georgia, serif;
     font-size: 17px;
     font-weight: 700;
@@ -326,6 +326,8 @@
 
 .reward-icon {
     font-size: 20px;
+    display: flex;
+    color: var(--dorado);
 }
 
 /* Pie de tarjeta */

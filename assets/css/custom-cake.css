@@ -206,7 +206,7 @@ INTRO
     background: var(--verde-oliva);
     color: var(--blanco);
     padding: 15px 38px;
-    border-radius: 999px;
+    border-radius: 10px;
     font-size: 16px;
     font-weight: 700;
     display: inline-block;

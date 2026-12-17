@@ -448,7 +448,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 2px solid var(--azul-gris-medio);
+    border: 1px solid var(--dorado);
+    color: var(--verde-oliva);
 }
 
 .value-card h4 {
@@ -537,7 +538,7 @@
     font-size: 16px;
     font-weight: 600;
     text-decoration: none;
-    border-radius: 50px;
+    border-radius: 10px;
     transition: all 0.3s ease;
 }
 
