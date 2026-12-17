@@ -40,3 +40,52 @@ Los documentos internos (personal, contratos, cartas, recibos, datos fiscales, p
 * **Hosting y DNS:** GitHub Pages (rama `main`) con DNS en Cloudflare
 * **Arquitectura:** HTML5, CSS3 modular (`assets/css/`) y JavaScript sin dependencias (`assets/js/`).
 * **Servidor local:** `python -m http.server 8080 --bind 127.0.0.1` y abrir `http://localhost:8080/`
+
+---
+
+## ✅ Reglas obligatorias
+
+Aplican a cualquier persona o IA que cambie este sitio.
+
+1. **Todo cambio debe pasar `npm test` antes de hacer commit o push.** Solo necesita Node 20 o superior; no hay que instalar nada. Si una prueba falla, se corrige el sitio. Una prueba solo se cambia cuando cambió a propósito lo que comprueba (por ejemplo, el horario), y en el mismo commit.
+2. **Nunca poner documentos internos, de personal o con datos personales en este repositorio.** Se publica en internet.
+3. **El menú vive como HTML en `menu.html`.** El PDF (`assets/documents/menu.pdf`) es solo una descarga adicional. Cuando cambie un precio hay que actualizar tres lugares: la lista visible, el JSON-LD de tipo `Menu` de la misma página y el PDF. Las pruebas comparan los dos primeros; el PDF hay que revisarlo a mano.
+4. **El encabezado y el pie son HTML estático repetido en cada página.** Al cambiarlos, cambiarlos en todas. Las pruebas exigen que sean idénticos. No volver a cargarlos con JavaScript.
+5. **Horario, teléfono y dirección deben coincidir** en el pie, el JSON-LD `Bakery` de `index.html`, `llms.txt` y el Perfil de Empresa de Google.
+6. **No inventar datos del negocio** (precios, horarios, entregas, sabores). Si falta un dato, se pregunta.
+7. **Página nueva:** un solo `h1`, título de hasta 60 caracteres, descripción de hasta 160, canonical, Open Graph, JSON-LD y su URL en `sitemap.xml`.
+8. **Imágenes:** formato webp, máximo 1600 px de ancho y 300 KB, con `alt`, `width` y `height`.
+9. **`AGENTS.md`, `GEMINI.md` y `CLAUDE.md` tienen el mismo contenido.** Al editar uno, copiarlo a los otros dos.
+
+---
+
+## 🔎 Optimizaciones SEO/GEO aplicadas
+
+SEO es aparecer en Google; GEO es que asistentes como ChatGPT, Gemini o Claude entiendan y recomienden el negocio. No deshacer lo siguiente:
+
+| Qué se hizo | Por qué |
+| --- | --- |
+| Menú en HTML en lugar de un PDF incrustado, sin redirección automática en celular | Google y los asistentes leen productos y precios directamente, y en celular ya no hay que abrir un PDF |
+| Encabezado y pie estáticos | Muchos asistentes no ejecutan JavaScript: antes no veían la navegación, el teléfono ni el horario |
+| Nombre, dirección y teléfono como texto en el pie de todas las páginas | Es la señal básica para búsquedas locales |
+| JSON-LD `Bakery` con teléfono, horario, coordenadas, mapa, menú y perfiles | Le dice a los buscadores exactamente qué es el negocio y dónde está |
+| JSON-LD `WebSite`, `Menu` y `BreadcrumbList` | Conecta el sitio, el menú con precios y la ubicación de cada página |
+| `h1`, título y texto de inicio con "Puebla" y "Ex Hacienda Mayorazgo" | Son las palabras que usa quien busca cerca |
+| Canonical en cada página | Evita versiones duplicadas de una misma URL |
+| Open Graph y Twitter Card con fotos reales (`assets/images/og/`) | El enlace se ve bien al compartirlo en WhatsApp y redes |
+| Sin `meta keywords` | Google la ignora |
+| `llms.txt` | Resumen corto del negocio para asistentes de IA |
+| `_config.yml` | Evita que GitHub Pages publique los archivos de trabajo (instrucciones, pruebas) |
+| Imágenes comprimidas y con medidas | Carga más rápida y sin saltos de contenido |
+
+---
+
+## 📌 Pendiente (fuera del código)
+
+- [ ] Perfil de Empresa de Google: completar y mantener al día horario, fotos, menú y categoría.
+- [ ] Bing Places y Apple Business Connect.
+- [ ] Google Search Console y Bing Webmaster Tools: dar de alta el sitio y enviar `sitemap.xml`.
+- [ ] Pedir reseñas a clientes y responderlas.
+- [ ] Mismo nombre, dirección y teléfono en Rappi e Instagram.
+- [ ] Confirmar si abren los domingos (el sitio no lo menciona).
+- [ ] Pasteles personalizados: agregar tamaños, sabores, precio desde y días de anticipación, más preguntas frecuentes, cuando la dirección dé los datos.

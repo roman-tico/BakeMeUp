@@ -8,7 +8,9 @@ El objetivo de esta arquitectura es ofrecer un rendimiento altísimo, ser fácil
 
 ## 📁 Arquitectura Completa del Repositorio
 
-El proyecto está dividido en tres pilares fundamentales que viven en la raíz del repositorio: **Vistas Principales (HTML)**, **Recursos Estáticos (`assets/`)** y **Módulos Reutilizables (`components/`)**.
+El proyecto está dividido en **Vistas Principales (HTML)**, **Recursos Estáticos (`assets/`)** y **Pruebas (`tests/`)**.
+
+> Antes de cambiar algo, lee las **Reglas obligatorias** de [`AGENTS.md`](AGENTS.md). Todo cambio debe pasar `npm test`.
 
 A continuación se detalla cada componente y cómo contribuye al ecosistema del sitio web:
 
@@ -16,7 +18,8 @@ A continuación se detalla cada componente y cómo contribuye al ecosistema del 
 Estos son los archivos de entrada o "páginas" a las que acceden los usuarios directamente.
 - `index.html`: La página de inicio (Landing Page). Contiene el gancho visual (Hero), un resumen de la esencia de la marca, una cuadrícula con productos destacados y la información de horarios/ubicación.
 - `about.html`: Página "Sobre nosotras". Cuenta con un diseño alternado por colores (crema, verde oliva, oscuro) que narra la historia, misión, visión y valores de la marca mediante un diseño tipográfico de columnas.
-- `menu.html`: El catálogo digital de los productos. Está diseñado para que los clientes puedan revisar las categorías (bebidas calientes, pasteles, etc.).
+- `menu.html`: El menú de bebidas con precios, escrito en HTML. El PDF (`assets/documents/menu.pdf`) es solo una descarga adicional.
+- `club.html`: Programa de lealtad Bake Me Up Club.
 - `custom-cake.html`: Página interactiva y detallada sobre la personalización de pasteles.
 
 ### 2. Recursos Estáticos (`/assets`)
@@ -31,34 +34,29 @@ El CSS no está en un solo archivo gigante, sino que está modularizado para evi
 - **`home.css`:** Contiene clases estrictamente utilizadas en `index.html` (ej. el Hero principal, la cuadrícula de productos, sección Welcome).
 - **`about.css`:** Estilos exclusivos para la narración visual de `about.html` (textos en columnas, tarjetas con sombras dinámicas sobre fondos verdes).
 - **`custom-cake.css`:** Reglas CSS dedicadas únicamente al diseño de la página de pasteles personalizados.
+- **`menu.css`** y **`club.css`:** Estilos de `menu.html` y `club.html`.
 
 #### `/assets/js/` (Lógica e Interactividad)
 - **`main.js`:** El único controlador de JavaScript. Su función es vital y se divide en:
-  1. **Inyección Dinámica:** Busca los `divs` con IDs especiales (`#header-placeholder`) y mediante una petición `fetch`, carga el código HTML directamente desde la carpeta `/components`.
-  2. **Interacciones UI:** Activa el menú de hamburguesa en pantallas de celular.
-  3. **Animaciones al hacer Scroll (Intersection Observer):** Detecta cuando el usuario baja por la página y hace aparecer suavemente las tarjetas de productos (`.producto-card`) desde abajo.
-  4. **Navegación Suave (Smooth Scroll):** Para los anclajes de la página.
+  1. **Interacciones UI:** Activa el menú de hamburguesa en pantallas de celular y marca la página actual en la navegación.
+  2. **Animaciones al hacer Scroll (Intersection Observer):** Detecta cuando el usuario baja por la página y hace aparecer suavemente las tarjetas de productos (`.producto-card`) desde abajo.
+  3. **Navegación Suave (Smooth Scroll):** Para los anclajes de la página.
 
 #### `/assets/images/` y `/assets/fonts/`
 - **`fonts/`:** Tipografías locales (`Armany` y `Bake Script`). Al estar locales en el repositorio, la web no depende de Google Fonts, aumentando la velocidad de carga y privacidad.
 - **`images/`:** Fotografías de productos (optimizadas en formato `.webp` para que pesen poco), íconos SVG y logotipos en alta resolución.
 
-### 3. Módulos Reutilizables (`/components`)
-Esta carpeta soluciona el clásico problema de tener que copiar y pegar el mismo Header y Footer en cada una de las páginas HTML.
+### 3. Encabezado y pie de página
+El encabezado y el pie son HTML estático repetido en cada página, para que Google y los asistentes de IA los lean sin ejecutar JavaScript. **Al cambiarlos, hay que cambiarlos en todas las páginas.** Las pruebas fallan si alguna queda distinta.
 
-- **`header.html`:** Contiene el logotipo, los enlaces de navegación y el botón del menú de hamburguesa.
-- **`footer.html`:** Contiene los horarios dinámicos, enlaces de redes sociales y derechos de autor.
-
-**¿Cómo funciona esta inyección?**
-Cuando abres `index.html` en el navegador, el navegador lee la etiqueta vacía `<div id="header-placeholder"></div>`. Inmediatamente después, `main.js` entra en acción, va a la carpeta `components/`, copia el código de `header.html` y lo rellena dentro de ese `div`. Esto significa que **si un día necesitas agregar una nueva pestaña al menú, solo editas `header.html` una vez**, y se actualizará instantáneamente en todo el sitio web.
+### 4. Pruebas (`/tests`)
+`npm test` revisa títulos, descripciones, datos estructurados, enlaces, imágenes, menú, sitemap y que no haya documentos internos. Solo necesita Node 20 o superior, sin instalar nada. También corre en GitHub en cada push y pull request.
 
 ---
 
 ## 🛠️ Guía de Desarrollo Local
 
-Debido a que el JavaScript utiliza la API `fetch` para traer los componentes (Header y Footer), **no puedes simplemente dar doble clic a `index.html` para verlo en tu navegador.** Los navegadores modernos bloquean estas peticiones por seguridad (política de CORS) cuando se usan bajo el protocolo `file://`.
-
-Necesitas levantar un servidor local ligero:
+Para ver el sitio igual que en producción, levanta un servidor local ligero:
 
 ### Método 1: Python (Para Mac/Linux o Windows con Python instalado)
 1. Abre tu terminal (Símbolo del sistema, PowerShell, Terminal de MacOS).
