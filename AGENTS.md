@@ -37,7 +37,7 @@ Los documentos internos (personal, contratos, cartas, recibos, datos fiscales, p
 
 * **Dominio en producción:** `https://bakemeup.mx`
 * **Repositorio:** `https://github.com/roman-tico/BakeMeUp.git`
-* **Hosting y DNS:** GitHub Pages (rama `main`) con DNS en Cloudflare
+* **Hosting y DNS:** Cloudflare, que publica la rama `main` en cada push. Sirve las páginas sin `.html` (`/menu.html` redirige a `/menu`)
 * **Arquitectura:** HTML5, CSS3 modular (`assets/css/`) y JavaScript sin dependencias (`assets/js/`).
 * **Servidor local:** `python -m http.server 8080 --bind 127.0.0.1` y abrir `http://localhost:8080/`
 
@@ -71,11 +71,11 @@ SEO es aparecer en Google; GEO es que asistentes como ChatGPT, Gemini o Claude e
 | JSON-LD `Bakery` con teléfono, horario, coordenadas, mapa, menú y perfiles | Le dice a los buscadores exactamente qué es el negocio y dónde está |
 | JSON-LD `WebSite`, `Menu` y `BreadcrumbList` | Conecta el sitio, el menú con precios y la ubicación de cada página |
 | `h1`, título y texto de inicio con "Puebla" y "Ex Hacienda Mayorazgo" | Son las palabras que usa quien busca cerca |
-| Canonical en cada página | Evita versiones duplicadas de una misma URL |
+| Canonical en cada página, sin `.html` | Evita versiones duplicadas y apunta a la dirección final, no a una redirección |
 | Open Graph y Twitter Card con fotos reales (`assets/images/og/`) | El enlace se ve bien al compartirlo en WhatsApp y redes |
 | Sin `meta keywords` | Google la ignora |
 | `llms.txt` | Resumen corto del negocio para asistentes de IA |
-| `_config.yml` | Evita que GitHub Pages publique los archivos de trabajo (instrucciones, pruebas) |
+| `_config.yml` | Excluye los archivos de trabajo, pero solo en GitHub Pages. El sitio está en Cloudflare, que lo ignora: **esos archivos sí son públicos** |
 | Imágenes comprimidas y con medidas | Carga más rápida y sin saltos de contenido |
 
 ---

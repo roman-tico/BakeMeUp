@@ -11,7 +11,7 @@
 
 ## Páginas
 
-- [Menú de bebidas](https://bakemeup.mx/menu.html): café caliente y frío, matcha, chai, taro, limonadas, frappés y smoothies de proteína, con precios en pesos mexicanos
-- [Pasteles personalizados](https://bakemeup.mx/custom-cake.html): pasteles para cumpleaños, aniversarios y eventos; se cotizan por WhatsApp
-- [Bake Me Up Club](https://bakemeup.mx/club.html): tarjeta digital de lealtad gratuita
-- [Sobre nosotras](https://bakemeup.mx/about.html): esencia, misión, visión y valores
+- [Menú de bebidas](https://bakemeup.mx/menu): café caliente y frío, matcha, chai, taro, limonadas, frappés y smoothies de proteína, con precios en pesos mexicanos
+- [Pasteles personalizados](https://bakemeup.mx/custom-cake): pasteles para cumpleaños, aniversarios y eventos; se cotizan por WhatsApp
+- [Bake Me Up Club](https://bakemeup.mx/club): tarjeta digital de lealtad gratuita
+- [Sobre nosotras](https://bakemeup.mx/about): esencia, misión, visión y valores

@@ -37,7 +37,8 @@ const jsonld = html =>
 const bloque = (html, nombre, clase) =>
     sinScripts(html).match(new RegExp(`<${nombre} class="${clase}">[\\s\\S]*?</${nombre}>`))?.[0];
 
-const urlDePagina = f => (f === 'index.html' ? BASE : BASE + f);
+// El hosting redirige /menu.html a /menu: la dirección oficial va sin .html
+const urlDePagina = f => (f === 'index.html' ? BASE : BASE + f.replace(/\.html$/, ''));
 
 function archivos(dir = ROOT) {
     return readdirSync(dir, { withFileTypes: true }).flatMap(e => {
@@ -127,10 +128,8 @@ for (const pagina of paginas) {
 test('sitemap.xml y las páginas coinciden', () => {
     const urls = [...leer('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].trim());
     for (const p of paginas) assert.ok(urls.includes(urlDePagina(p)), `${p} no está en sitemap.xml`);
-    for (const u of urls) {
-        assert.ok(u.startsWith(BASE), `URL ajena en el sitemap: ${u}`);
-        assert.ok(existsSync(join(ROOT, u.slice(BASE.length) || 'index.html')), `el sitemap apunta a algo que no existe: ${u}`);
-    }
+    const validas = paginas.map(urlDePagina);
+    for (const u of urls) assert.ok(validas.includes(u), `el sitemap apunta a algo que no existe: ${u}`);
 });
 
 test('no hay documentos internos en el repositorio', () => {

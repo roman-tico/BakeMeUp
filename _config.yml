@@ -1,4 +1,5 @@
-# GitHub Pages: archivos del repositorio que NO se publican en bakemeup.mx.
+# Archivos que NO se publican si el sitio se sirve con GitHub Pages.
+# Hoy bakemeup.mx lo sirve Cloudflare, que ignora este archivo: todo lo del repositorio es público.
 # Ojo: siguen siendo visibles en GitHub si el repositorio es público.
 exclude:
   - AGENTS.md
