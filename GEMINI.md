@@ -1,5 +1,7 @@
 # Directrices Operativas: Bake Me Up (BMU) 🧁
 
+> ⚠️ **Antes de cualquier cambio lee [SEO-GEO.md](SEO-GEO.md).** Mantener al día el SEO (Google y Google Maps) y el GEO (ChatGPT, Gemini, Perplexity y otros asistentes) es parte de cada cambio, no un extra. Un cambio de precio, horario, foto o página no está terminado hasta completar su lista en ese archivo.
+
 > **Este repositorio es público y se publica tal cual en https://bakemeup.mx.** Nada de lo que se guarde aquí es privado.
 
 ---
@@ -45,7 +47,7 @@ Los documentos internos (personal, contratos, cartas, recibos, datos fiscales, p
 
 ## ✅ Reglas obligatorias
 
-Aplican a cualquier persona o IA que cambie este sitio.
+Aplican a cualquier persona o IA que cambie este sitio. La lista de qué actualizar con cada tipo de cambio está en [SEO-GEO.md](SEO-GEO.md).
 
 1. **Todo cambio debe pasar `npm test` antes de hacer commit o push.** Solo necesita Node 20 o superior; no hay que instalar nada. Si una prueba falla, se corrige el sitio. Una prueba solo se cambia cuando cambió a propósito lo que comprueba (por ejemplo, el horario), y en el mismo commit.
 2. **Nunca poner documentos internos, de personal o con datos personales en este repositorio.** Se publica en internet.
@@ -55,7 +57,7 @@ Aplican a cualquier persona o IA que cambie este sitio.
 6. **No inventar datos del negocio** (precios, horarios, entregas, sabores). Si falta un dato, se pregunta.
 7. **Página nueva:** un solo `h1`, título de hasta 60 caracteres, descripción de hasta 160, canonical, Open Graph, JSON-LD y su URL en `sitemap.xml`.
 8. **Imágenes:** formato webp, máximo 1600 px de ancho y 300 KB, con `alt`, `width` y `height`.
-9. **`AGENTS.md`, `GEMINI.md` y `CLAUDE.md` tienen el mismo contenido.** Al editar uno, copiarlo a los otros dos.
+9. **`AGENTS.md`, `GEMINI.md` y `CLAUDE.md` tienen el mismo contenido.** Al editar uno, copiarlo a los otros dos. `.cursorrules` y `.github/copilot-instructions.md` son un resumen, también iguales entre sí.
 
 ---
 

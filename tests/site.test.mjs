@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join, dirname, extname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://bakemeup.mx/';
@@ -149,6 +150,58 @@ test('no hay CURP ni RFC en los archivos de texto', () => {
 test('las instrucciones para IAs son iguales en los tres archivos', () => {
     assert.equal(leer('GEMINI.md'), leer('AGENTS.md'), 'GEMINI.md y AGENTS.md difieren');
     assert.equal(leer('CLAUDE.md'), leer('AGENTS.md'), 'CLAUDE.md y AGENTS.md difieren');
+});
+
+test('todas las instrucciones para IAs mandan a leer SEO-GEO.md', () => {
+    assert.ok(existsSync(join(ROOT, 'SEO-GEO.md')), 'falta SEO-GEO.md');
+    for (const f of ['AGENTS.md', '.cursorrules', '.github/copilot-instructions.md']) {
+        assert.ok(leer(f).slice(0, 600).includes('SEO-GEO.md'), `${f} debe mencionar SEO-GEO.md al inicio`);
+    }
+    assert.equal(leer('.github/copilot-instructions.md'), leer('.cursorrules'), 'el resumen para Copilot y Cursor difiere');
+});
+
+test('llms.txt tiene el teléfono, el horario y todas las páginas', () => {
+    const llms = leer('llms.txt');
+    const pie = texto(bloque(leer('index.html'), 'footer', 'footer'));
+    const telefono = pie.match(/\+52[\d ]+\d/)?.[0];
+    assert.ok(telefono && llms.includes(telefono), `llms.txt no tiene el teléfono del pie (${telefono})`);
+    const horas = [...pie.matchAll(/(\d{1,2}:\d{2}) - (\d{1,2}:\d{2})/g)].map(m => `de ${m[1].padStart(5, '0')} a ${m[2].padStart(5, '0')}`);
+    assert.ok(horas.length > 0, 'no se encontró el horario en el pie');
+    for (const h of horas) assert.ok(llms.includes(h), `llms.txt no tiene el horario del pie: "${h}"`);
+    for (const p of paginas.filter(p => p !== 'index.html')) {
+        assert.ok(llms.includes(`(${urlDePagina(p)})`), `llms.txt no enlaza a ${p}`);
+    }
+});
+
+test('lastmod de sitemap.xml está al día con los cambios de cada página', t => {
+    const git = (...args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+    try {
+        if (git('rev-parse', '--is-shallow-repository') === 'true') return t.skip('historial de git incompleto');
+    } catch {
+        return t.skip('git no está disponible');
+    }
+    const fechas = xml => Object.fromEntries([...xml.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)].map(m => [m[1], m[2]]));
+    const fechasEn = ref => {
+        try { return fechas(git('show', `${ref}:sitemap.xml`)); } catch { return {}; }
+    };
+    const actual = fechas(leer('sitemap.xml'));
+    const d = new Date();
+    const hoy = [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(n => String(n).padStart(2, '0')).join('-');
+
+    for (const p of paginas) {
+        const url = urlDePagina(p);
+        assert.match(actual[url] ?? '', /^\d{4}-\d{2}-\d{2}$/, `${p} no tiene lastmod en sitemap.xml`);
+        // Vale si la fecha alcanza a la del cambio, o si el mismo cambio ya la movió
+        // (así no falla al fusionar un PR días después).
+        if (git('status', '--porcelain', '--', p)) {
+            assert.ok(actual[url] >= hoy || actual[url] !== fechasEn('HEAD')[url],
+                `${p} tiene cambios: pon su lastmod en ${hoy}`);
+            continue;
+        }
+        const [commit, fecha] = git('log', '-1', '--format=%H %as', '--', p).split(' ');
+        assert.ok(actual[url] >= fecha || fechasEn(commit)[url] !== fechasEn(`${commit}^`)[url],
+            `${p} cambió el ${fecha} y su lastmod es ${actual[url]}`);
+    }
 });
 
 describe('menú', () => {

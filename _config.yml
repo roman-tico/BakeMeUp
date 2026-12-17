@@ -6,6 +6,8 @@ exclude:
   - GEMINI.md
   - CLAUDE.md
   - README.md
+  - SEO-GEO.md
+  - .cursorrules
   - package.json
   - tests
   - .github

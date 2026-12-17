@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # historial completo: se comparan fechas con sitemap.xml
       - uses: actions/setup-node@v4
         with:
           node-version: 22
