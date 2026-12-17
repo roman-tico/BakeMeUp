@@ -1,0 +1,10 @@
+# Documentos internos: nunca en este repositorio (se publica en bakemeup.mx)
+docs/
+scripts/
+*.docx
+*.xlsx
+
+# Archivos temporales de Office
+~$*
+
+node_modules/

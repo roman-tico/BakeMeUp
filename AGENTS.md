@@ -1,87 +1,42 @@
 # Directrices Operativas: Bake Me Up (BMU) 🧁
 
----
-
-## 🎯 Identidad y Rol del Asistente en este Espacio
-En este espacio y proyecto (**Bake Me Up**), operamos como **miembros del equipo interno de Bake Me Up (administración, dirección y operaciones internas)**. 
-* **Bake Me Up (Este espacio):** Trabajo operativo interno de la empresa (gestión de personal, expedientes de colaboradores, cartas formales, estandarización de recetas, manuales de marca y papelería corporativa).
-* **MexaDev (Espacio independiente):** Consultoría externa tecnológica y de desarrollo de software. No es una carpeta de respaldo, son entidades y funciones de trabajo completamente distintas.
+> **Este repositorio es público y se publica tal cual en https://bakemeup.mx.** Nada de lo que se guarde aquí es privado.
 
 ---
 
-## 📁 Carpeta Oficial de Trabajo: BAKE ME UP ADMINISTRACION
+## 🎯 Identidad y rol del asistente
 
-La carpeta operativa oficial de la empresa en Google Drive es **`BAKE ME UP ADMINISTRACION`**, la cual se encuentra vinculada en Windows mediante el acceso directo:
-* **Acceso Directo en Mi Unidad:** `G:\Mi unidad\BAKE ME UP ADMINISTRACION .lnk`
-* **Ruta de Resolución en Windows:**  
-***REMOVED***
-***REMOVED***
-
-### Subcarpetas Operativas Clave:
-1. **Plantillas y Formatos Laborales:**  
-***REMOVED***
-***REMOVED***
-***REMOVED***
-***REMOVED***
-***REMOVED***
-3. **Repositorio Local de Documentos:**  
-   `c:\Users\Carlos Ruiz\Documents\GitHub\BakeMeUp\docs\`
+En este proyecto (**Bake Me Up**) operamos como miembros del equipo interno de Bake Me Up. **MexaDev** es una consultoría externa, con funciones de trabajo completamente distintas: no mezclar archivos ni información.
 
 ---
 
-## 🏛️ Datos Fiscales y Corporativos de Bake Me Up
+## 🔒 Documentos internos: fuera de este repositorio
 
-* **Marca Comercial:** Bake Me Up
-* **Giro:** Repostería Fina Artesanal y Café de Especialidad
-***REMOVED***
-***REMOVED***
-* **Régimen Fiscal:** 626 - Régimen Simplificado de Confianza (RESICO)
-* **Domicilio Fiscal Oficial (según CSF SAT):**  
-  **Avenida Municipio Libre 1972, Local 8, Colonia Ex-Hacienda Mayorazgo, C.P. 72480, Puebla, Puebla (Plaza Pabellón Las Torres)**
-* **Sitio Web Oficial:** `bakemeup.mx`
+Los documentos internos (personal, contratos, cartas, recibos, datos fiscales, propuestas económicas y los scripts que los generan) **nunca** se guardan aquí. Viven en:
 
----
+* **Carpeta local:** `C:\Users\Carlos Ruiz\Documents\BakeMeUp-documentos-internos\`
+  * `docs\` y `scripts\`: lo que antes estaba en este repositorio.
+  * `AGENTS-original-con-datos-internos.md`: datos fiscales, de colaboradores y rutas de Google Drive que antes estaban en este archivo. Consultarlo ahí cuando se trabaje en un documento interno.
+* **Google Drive:** carpeta `BAKE ME UP ADMINISTRACION` (la ruta completa está en el archivo anterior).
 
-## 👥 Colaboradores y Personal Clave
-
-* **Único Colaborador Varón:**  
-***REMOVED***
-***REMOVED***
-  * **Puesto:** **Encargado de Producción** *(ascendido con responsabilidades de abasto a proveedores fijos, control autónomo de producción y programación de hornos)*
-***REMOVED***
+**Regla de guardado de documentos oficiales:** al generar o actualizar un documento corporativo, carta o formato laboral, guardar copias en la carpeta de Google Drive que corresponda y en `C:\Users\Carlos Ruiz\Documents\BakeMeUp-documentos-internos\docs\`. **Jamás en este repositorio.**
 
 ---
 
-## 🌐 Infraestructura Web y Entorno de Desarrollo Local
+## 🏛️ Datos públicos del negocio
 
-* **Dominio Oficial en Producción:** `https://bakemeup.mx`
-* **Cuenta y Repositorio de Despliegue:** 
-***REMOVED***
-  * Usuario GitHub: `roman-tico`
-  * Repositorio: `https://github.com/roman-tico/BakeMeUp.git`
-  * Hosting & DNS: GitHub Pages con proxy / DNS en Cloudflare
-* **Arquitectura Web:**
-  * Vanilla HTML5, CSS3 modular (`assets/css/`), JavaScript modular (`assets/js/`).
-  * Inyección asíncrona de componentes (`components/header.html`, `components/footer.html`) mediante `fetch()`.
-* **Entorno de Ejecución Local:**
-  * **Servidor HTTP:** Requiere servidor HTTP local para evitar bloqueos CORS en la carga de componentes.
-  * **Comando de Arranque:** `python -m http.server 8080 --bind 127.0.0.1`
-  * **Rutas Locales Principales:**
-    * Inicio: `http://localhost:8080/` o `http://localhost:8080/index.html`
-    * Menú Digital: `http://localhost:8080/menu.html`
-    * Personaliza tu Pastel: `http://localhost:8080/custom-cake.html`
-    * Bake Me Up Club: `http://localhost:8080/club.html`
-    * Sobre Nosotras (About Us): `http://localhost:8080/about.html`
-    * Componente Header: `http://localhost:8080/components/header.html`
-    * Componente Footer: `http://localhost:8080/components/footer.html`
+* **Marca comercial:** Bake Me Up
+* **Giro:** Repostería fina artesanal y café de especialidad
+* **Dirección pública:** Blvd. Municipio Libre 1972, Ex Hacienda Mayorazgo, C.P. 72480, Puebla, Puebla
+* **Teléfono / WhatsApp:** +52 1 221 362 6142
+* **Sitio web oficial:** `bakemeup.mx`
 
 ---
 
-## 📝 Regla de Guardado de Documentos Oficiales
+## 🌐 Infraestructura web y entorno de desarrollo local
 
-Siempre que se genere o actualice un documento corporativo, carta administrativa o formato laboral para Bake Me Up, el asistente debe depositar copias automáticamente en:
-***REMOVED***
-***REMOVED***
-3. `c:\Users\Carlos Ruiz\Documents\GitHub\BakeMeUp\docs\`
-
-
+* **Dominio en producción:** `https://bakemeup.mx`
+* **Repositorio:** `https://github.com/roman-tico/BakeMeUp.git`
+* **Hosting y DNS:** GitHub Pages (rama `main`) con DNS en Cloudflare
+* **Arquitectura:** HTML5, CSS3 modular (`assets/css/`) y JavaScript sin dependencias (`assets/js/`).
+* **Servidor local:** `python -m http.server 8080 --bind 127.0.0.1` y abrir `http://localhost:8080/`
