@@ -8,12 +8,13 @@ const $$ = (selector, scope = document) => scope.querySelectorAll(selector);
 // MARCAR ENLACE ACTIVO EN NAV
 // =============================
 function initActiveNavLink() {
-    const rawPath = window.location.pathname.split('/').pop();
-    const currentPage = rawPath === '' ? 'index.html' : rawPath;
+    // Los enlaces van sin .html (/menu); localmente o con .html se normaliza igual
+    const limpiar = ruta => ruta.replace(/\.html$/, '').replace(/\/index$/, '/').replace(/(.)\/$/, '$1');
+    const currentPage = limpiar(window.location.pathname);
 
     $$('.nav-link, .nav-cta').forEach(link => {
         const href = link.getAttribute('href');
-        if (href === currentPage) {
+        if (limpiar(href) === currentPage) {
             if (link.classList.contains('nav-link')) {
                 link.classList.add('active');
             }

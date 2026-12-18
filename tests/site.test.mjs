@@ -5,12 +5,15 @@ import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join, dirname, extname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { generar as generarEstilos } from '../tools/estilos-en-linea.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://bakemeup.mx/';
 const leer = ruta => readFileSync(join(ROOT, ruta), 'utf8').replace(/\r\n/g, '\n');
 
-const paginas = readdirSync(ROOT).filter(f => f.endsWith('.html'));
+const todasLasHtml = readdirSync(ROOT).filter(f => f.endsWith('.html'));
+// 404.html no es una página del sitio: no va en sitemap ni lleva canonical
+const paginas = todasLasHtml.filter(f => f !== '404.html');
 
 // ---------- utilidades de HTML ----------
 const sinComentarios = html => html.replace(/<!--[\s\S]*?-->/g, '');
@@ -94,7 +97,7 @@ for (const pagina of paginas) {
             const footer = bloque(html, 'footer', 'footer');
             assert.ok(header, 'falta <header class="header">');
             assert.ok(footer, 'falta <footer class="footer">');
-            for (const destino of ['index.html', 'menu.html', 'custom-cake.html', 'club.html', 'about.html']) {
+            for (const destino of ['/', '/menu', '/custom-cake', '/club', '/about']) {
                 assert.ok(header.includes(`href="${destino}"`), `la navegación no enlaza a ${destino}`);
             }
             const pie = texto(footer);
@@ -105,8 +108,25 @@ for (const pagina of paginas) {
             assert.equal(footer, bloque(leer('index.html'), 'footer', 'footer'), 'pie distinto al de index.html');
         });
 
+    });
+}
+
+for (const pagina of todasLasHtml) {
+    describe(`${pagina}: rutas e imágenes`, () => {
+        const html = leer(pagina);
+
         test('todas las imágenes tienen alt', () => {
             for (const img of etiquetas(html, 'img')) assert.match(img, /\salt="/, `sin alt: ${img}`);
+        });
+
+        test('las rutas locales empiezan con / (si no, en direcciones como /menu/ la página se ve sin estilos)', () => {
+            for (const etiqueta of etiquetas(html, '[a-z][a-z0-9]*')) {
+                const a = atributos(etiqueta);
+                for (const ref of [a.href, a.src]) {
+                    if (!ref || /^([a-z][a-z0-9+.-]*:|\/\/|\/|#)/i.test(ref)) continue;
+                    assert.fail(`ruta relativa "${ref}": escríbela como "/${ref}"`);
+                }
+            }
         });
 
         test('los enlaces y archivos locales existen', () => {
@@ -115,7 +135,9 @@ for (const pagina of paginas) {
                 for (const ref of [a.href, a.src]) {
                     if (!ref || /^([a-z][a-z0-9+.-]*:|\/\/)/i.test(ref)) continue;
                     const [ruta, ancla] = ref.split('#');
-                    const archivo = decodeURIComponent(ruta.split('?')[0]).replace(/^\//, '') || (ruta ? 'index.html' : pagina);
+                    let archivo = decodeURIComponent(ruta.split('?')[0]).replace(/^\//, '') || (ruta ? 'index.html' : pagina);
+                    // El hosting sirve /menu desde menu.html
+                    if (!existsSync(join(ROOT, archivo)) && existsSync(join(ROOT, archivo + '.html'))) archivo += '.html';
                     assert.ok(existsSync(join(ROOT, archivo)), `no existe ${ref}`);
                     if (ancla && archivo.endsWith('.html')) {
                         assert.ok(leer(archivo).includes(`id="${ancla}"`), `no existe el ancla ${ref}`);
@@ -125,6 +147,26 @@ for (const pagina of paginas) {
         });
     });
 }
+
+test('cada página trae sus estilos dentro y al día con assets/css', () => {
+    for (const f of todasLasHtml) {
+        const html = leer(f);
+        assert.match(html, /<!-- ESTILOS: [^>]*-->\s*(<link rel="preload"[^>]*>\s*)*<style>[\s\S]{2000,}?<\/style>\s*<!-- \/ESTILOS -->/,
+            `${f} no tiene el bloque de estilos: corre npm run css`);
+        assert.doesNotMatch(html, /<link rel="stylesheet" href="\/?assets\//, `${f} carga estilos como archivo aparte: corre npm run css`);
+        assert.equal(html, generarEstilos(html), `${f} tiene estilos viejos: editaste assets/css? corre npm run css`);
+    }
+});
+
+test('404.html: existe, no se indexa y tiene el mismo encabezado y pie', () => {
+    assert.ok(existsSync(join(ROOT, '404.html')), 'falta 404.html: sin ella Cloudflare responde con el inicio');
+    const html = leer('404.html');
+    assert.equal(meta(html, 'robots'), 'noindex');
+    assert.equal(etiquetas(html, 'h1').length, 1);
+    assert.equal(bloque(html, 'header', 'header'), bloque(leer('index.html'), 'header', 'header'));
+    assert.equal(bloque(html, 'footer', 'footer'), bloque(leer('index.html'), 'footer', 'footer'));
+    assert.ok(!leer('sitemap.xml').includes('404'), '404 no debe ir en el sitemap');
+});
 
 test('sitemap.xml y las páginas coinciden', () => {
     const urls = [...leer('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].trim());

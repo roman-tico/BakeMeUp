@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página no encontrada | Bake Me Up</title>
+
+    <!-- =====================
+    SEO & OPEN GRAPH
+    ===================== -->
+    <meta name="author" content="Bake Me Up">
+    <meta name="robots" content="noindex">
+
+    <!-- =====================
+    FAVICON / ICONOS
+    ===================== -->
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon/favicon.svg">
+    <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon/favicon-96x96.png">
+    <link rel="apple-touch-icon" href="/assets/images/favicon/apple-touch-icon.png">
+    <link rel="manifest" href="/assets/images/favicon/site.webmanifest">
+
+    <!-- ESTILOS: /assets/css/styles.css /assets/css/404.css (los genera npm run css; no editar aquí) -->
+    <link rel="preload" href="/assets/fonts/Armany-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/BakeScript.woff2" as="font" type="font/woff2" crossorigin>
+    <style>
+@font-face{font-family: 'Bake Script';src: url('/assets/fonts/BakeScript.woff2') format('woff2');font-weight: normal;font-style: normal;font-display: swap}@font-face{font-family: 'Armany';src: url('/assets/fonts/Armany-Regular.woff2') format('woff2');font-weight: normal;font-style: normal;font-display: swap}:root{--verde-oliva: #535839;--azul-gris-claro: #97a6bb;--azul-gris-medio: #79879b;--dorado: #d0bb7d;--cafe-oscuro: #26120f;--crema: #f5dfac;--blanco: #ffffff}*{margin: 0;padding: 0;box-sizing: border-box;-webkit-tap-highlight-color: transparent}html{scroll-behavior: smooth;max-width: 100%;overflow-x: hidden}body{font-family: 'Armany', Georgia, serif;color: var(--cafe-oscuro);background-color: var(--blanco);line-height: 1.7;overflow-x: hidden}body.menu-open{overflow: hidden}img{height: auto}.container{max-width: 1200px;margin: 0 auto;padding: 0 30px}.header{position: fixed;top: 0;left: 0;width: 100%;background-color: rgba(255, 255, 255, 0.98);backdrop-filter: blur(10px);-webkit-backdrop-filter: blur(10px);z-index: 1000;box-shadow: 0 1px 3px rgba(38, 18, 15, 0.08);font-family: 'Armany', Georgia, serif;transform: translateY(0);transition: transform 0.35s ease, box-shadow 0.35s ease}.header--hidden{transform: translateY(-100%)}.header .container{display: flex;justify-content: space-between;align-items: center;padding: 20px 10px 10px}.logo img{height: 86px;width: auto;display: block;transition: transform 0.3s ease}.logo:hover img{transform: scale(1.04)}.nav{display: flex;align-items: center;gap: 26px}.nav-link{font-family: 'Armany', Georgia, serif;color: var(--cafe-oscuro);text-decoration: none;font-size: 16px;font-weight: 600;letter-spacing: 0.8px;text-transform: uppercase;position: relative;transition: color 0.3s ease}.nav-link::after{content: '';position: absolute;bottom: -5px;left: 50%;transform: translateX(-50%);width: 0;height: 2px;background-color: var(--dorado);transition: width 0.3s ease}.nav-link:hover, .nav-link.active{color: var(--verde-oliva)}.nav-link:hover::after, .nav-link.active::after{width: 100%}.nav-cta{font-family: 'Armany', Georgia, serif;background-color: var(--verde-oliva);color: var(--blanco);text-decoration: none;font-size: 16px;font-weight: 600;padding: 9px 22px;border-radius: 10px;letter-spacing: 0.6px;transition: all 0.3s ease}.nav-cta:hover, .nav-cta[aria-current="page"]{background-color: var(--cafe-oscuro);transform: translateY(-2px);box-shadow: 0 4px 14px rgba(38, 18, 15, 0.2)}.btn-primary{display: inline-block;padding: 16px 48px;background-color: var(--verde-oliva);color: var(--blanco);text-decoration: none;font-size: 15px;font-weight: 600;letter-spacing: 0.5px;border-radius: 10px;transition: all 0.4s ease;box-shadow: 0 2px 10px rgba(83, 88, 57, 0.16)}.btn-primary:hover{background-color: var(--cafe-oscuro);transform: translateY(-2px);box-shadow: 0 6px 18px rgba(38, 18, 15, 0.18)}.btn-secondary{display: inline-block;padding: 16px 48px;background-color: transparent;color: var(--verde-oliva);text-decoration: none;font-size: 15px;font-weight: 600;letter-spacing: 0.5px;border: 1.5px solid var(--verde-oliva);border-radius: 10px;transition: all 0.4s ease}.btn-secondary:hover{background-color: var(--verde-oliva);color: var(--blanco);transform: translateY(-2px)}h1, h2, h3{font-family: 'Armany', Georgia, serif;font-weight: normal}.section-title, .section-title-dark{font-family: 'Armany', Georgia, serif;font-size: 56px;color: var(--cafe-oscuro);text-align: center;line-height: 1.2}.section-title{margin-bottom: 30px}.section-title-dark{margin-bottom: 70px}.section-title span, .section-title-dark span{font-family: 'Bake Script', cursive;font-size: 1.4em;color: inherit;font-weight: normal}.reveal-on-scroll{opacity: 0;transform: translateY(24px);transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);will-change: opacity, transform}.reveal-on-scroll.is-visible{opacity: 1;transform: translateY(0)}.visit-address-link{color: inherit;text-decoration: none;display: inline-block;transition: color 0.3s ease}.visit-address-link:hover{color: var(--dorado)}.address-icon{display: inline-flex;vertical-align: -3px;margin-right: 6px;color: var(--dorado)}.line-icon{display: block;flex-shrink: 0}.footer{background-color: var(--cafe-oscuro);color: var(--crema);padding: 35px 0 20px;margin-top: 0}.footer-content{display: grid;grid-template-columns: 1.3fr 1fr 1fr 0.8fr;gap: 40px;margin-bottom: 30px;align-items: start}.footer-bottom{text-align: center}.footer-bottom p{margin: 0}.footer-section{display: flex;flex-direction: column;align-items: flex-start;gap: 12px}.footer-section h4{font-family: 'Bake Script', cursive;font-size: 29px;margin-bottom: 0;color: var(--dorado);font-weight: normal}.footer-section h4.footer-heading-mixed{font-family: 'Armany', Georgia, serif}.footer-section h4.footer-heading-mixed .decorative-letter{font-family: 'Bake Script', cursive;font-size: 1.3em;vertical-align: top;display: inline-block;line-height: 1}.footer-section p{margin-bottom: 6px;line-height: 1.8;font-size: 18px}.footer-section strong{color: var(--dorado);font-weight: 600}.footer-address{opacity: 0.85}.footer-section a, .footer-map-link{color: var(--crema);text-decoration: none;display: inline-block;transition: color 0.3s ease}.footer-section a:hover, .footer-map-link:hover{color: var(--dorado)}.footer-brand{display: flex;flex-direction: column;gap: 15px;align-items: flex-start}.footer-logo{height: 160px;width: auto;object-fit: contain;margin-left: -20px;margin-top: -15px;margin-bottom: -10px;transform: scale(1.15);transform-origin: left center}.footer-tagline{font-style: italic;color: var(--azul-gris-claro);font-size: 16px}.social-link{display: flex;align-items: center;gap: 12px;text-decoration: none;color: var(--crema);font-size: 16px;font-family: 'Armany', Georgia, serif;transition: color 0.3s ease}.social-link:hover{color: var(--dorado)}.social-link svg{fill: currentColor;width: 24px;height: 24px;transition: transform 0.3s ease}.social-link:hover svg{transform: scale(1.08)}.menu-toggle{display: none;flex-direction: column;justify-content: center;align-items: center;gap: 6px;background: none;border: none;cursor: pointer;padding: 10px;min-width: 44px;min-height: 44px}.menu-toggle span{display: block;width: 28px;height: 3px;background-color: var(--cafe-oscuro);border-radius: 2px;transition: all 0.3s ease}@media (max-width: 968px){.footer-content{grid-template-columns: repeat(2, 1fr);gap: 40px}.section-title, .section-title-dark{font-size: 42px}}@media (max-width: 768px){.logo img{height: 58px}.header .container{padding: 9px 14px}.nav{position: fixed;top: 76px;left: -100%;width: 100%;height: calc(100vh - 76px);height: calc(100dvh - 76px);background-color: rgba(255, 255, 255, 0.99);backdrop-filter: blur(12px);-webkit-backdrop-filter: blur(12px);flex-direction: column;align-items: center;justify-content: flex-start;gap: 24px;padding: 36px 20px 50px;overflow-y: auto;-webkit-overflow-scrolling: touch;transition: left 0.32s cubic-bezier(0.25, 1, 0.5, 1);box-shadow: 0 12px 30px rgba(38, 18, 15, 0.12)}.nav.active{left: 0}.nav-link{font-size: 19px;padding: 6px 12px}.nav-cta{font-size: 17px;padding: 12px 28px;margin-top: 4px}.menu-toggle{display: flex}.menu-toggle.active span:nth-child(1){transform: rotate(45deg) translate(6px, 6px)}.menu-toggle.active span:nth-child(2){opacity: 0}.menu-toggle.active span:nth-child(3){transform: rotate(-45deg) translate(7px, -7px)}.footer{padding: 40px 0 24px}.footer-content{grid-template-columns: 1fr;gap: 32px;text-align: center;justify-items: center}.footer-section{align-items: center;text-align: center;width: 100%}.footer-brand{align-items: center;text-align: center}.footer-logo{margin: 0 auto;transform: scale(1);transform-origin: center center;display: block;height: 135px}.footer-heading-mixed{text-align: center;width: 100%}.social-link{justify-content: center;width: 100%}.footer-bottom{text-align: center}.section-title, .section-title-dark{font-size: 36px}.section-title-dark{margin-bottom: 45px}.footer-isotipo-img{height: 20px}.container{padding: 0 20px}}@media (max-width: 480px){.container{padding: 0 16px}.section-title, .section-title-dark{font-size: 32px}}.footer-hours{display: flex;flex-direction: column;align-items: flex-start}.footer-hours .hours-grid{display: grid;grid-template-columns: auto auto;gap: 8px 24px;font-size: 18px;text-align: left}.footer-hours .day{color: var(--dorado);font-weight: 600}.footer-hours .time{color: var(--crema);text-align: left}@media (max-width: 768px){.footer-hours{align-items: center;text-align: center;width: 100%}.footer-hours .hours-grid{display: grid;grid-template-columns: 1fr 1fr;gap: 6px 16px;text-align: center;width: auto;max-width: 280px;margin: 0 auto}.footer-hours .hours-grid > div{text-align: center}}
+.no-encontrada{margin-top: 116px;padding: 80px 0 90px;text-align: center;background-color: #fdfbf7}.no-encontrada-ilustracion{width: 160px;height: auto;margin: 0 auto 10px;display: block}.no-encontrada p{max-width: 520px;margin: 0 auto;font-size: 19px}.no-encontrada-acciones{display: flex;flex-wrap: wrap;justify-content: center;gap: 16px;margin-top: 32px}@media (max-width: 768px){.no-encontrada{margin-top: 76px;padding: 56px 0 64px}}
+    </style>
+    <!-- /ESTILOS -->
+</head>
+
+<body>
+
+    <!-- HEADER: mismo HTML en todas las páginas (lo comprueba npm test) -->
+    <header class="header">
+        <div class="container header-inner">
+
+            <a href="/" class="logo">
+                <img src="/assets/images/logos/logotipo-cafeoscuro-26120f.webp" width="480" height="319" alt="Bake Me Up">
+            </a>
+
+            <nav class="nav">
+                <a href="/" class="nav-link">Inicio</a>
+                <a href="/menu" class="nav-link">Menú</a>
+                <a href="/custom-cake" class="nav-cta">Personaliza tu pastel</a>
+                <a href="/club" class="nav-link">Bake Me Up Club</a>
+                <a href="/about" class="nav-link">Nosotras</a>
+            </nav>
+
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+    <main class="no-encontrada">
+        <div class="container">
+            <img src="/assets/images/Ilustraciones/rebanada-pastel-cereza.webp" alt="" width="275" height="200" class="no-encontrada-ilustracion">
+            <h1 class="section-title">Esta página no existe</h1>
+            <p>Puede que el enlace esté mal escrito o que la página ya no esté. Te ayudamos a encontrar lo que buscas:</p>
+            <div class="no-encontrada-acciones">
+                <a href="/" class="btn-primary">Ir al inicio</a>
+                <a href="/menu" class="btn-secondary">Ver el menú</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER: mismo HTML en todas las páginas (lo comprueba npm test) -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-section footer-brand">
+                    <img src="/assets/images/logos/logotipo-crema-f5dfac.webp" width="480" height="480" loading="lazy" decoding="async" 
+                         alt="Bake Me Up" class="footer-logo">
+
+                    <p class="footer-tagline">
+                        Postres, Pasteles y Café
+                    </p>
+                </div>
+
+
+                <div class="footer-section">
+                    <h4 class="footer-heading-mixed">
+                        <span class="decorative-letter">C</span><span class="heading-text">ontacto</span>
+                    </h4>
+
+                    <p>
+                        <a href="https://wa.me/522213626142" target="_blank" rel="noopener">
+                            +52 1 221 362 6142
+                        </a>
+                    </p>
+
+                    <p class="footer-address">
+                        <a href="https://maps.app.goo.gl/NJ14GSEf7EmWPsYf8" target="_blank" rel="noopener">
+                            Blvd. Municipio Libre 1972,<br>
+                            Ex Hacienda Mayorazgo,<br>
+                            72480 Puebla, Puebla
+                        </a>
+                    </p>
+                </div>
+
+
+                <div class="footer-section footer-hours">
+                    <h4 class="footer-heading-mixed">
+                        <span class="decorative-letter">H</span><span class="heading-text">orarios</span>
+                    </h4>
+
+                    <div class="hours-grid">
+                        <div><strong>Lunes a Viernes</strong></div>
+                        <div>09:00 - 21:00</div>
+
+                        <div><strong>Sábados</strong></div>
+                        <div>9:00 - 19:00</div>
+
+                    </div>
+                </div>
+
+
+                <div class="footer-section">
+
+                    <a href="https://www.instagram.com/bakemeup_mx/" target="_blank" rel="noopener" class="social-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M7.75 2C4.574 2 2 4.574 2 7.75v8.5C2 19.426 4.574 22 7.75 22h8.5C19.426 22 22 19.426 22 16.25v-8.5C22 4.574 19.426 2 16.25 2h-8.5zm0 2h8.5A3.75 3.75 0 0 1 20 7.75v8.5A3.75 3.75 0 0 1 16.25 20h-8.5A3.75 3.75 0 0 1 4 16.25v-8.5A3.75 3.75 0 0 1 7.75 4zm9.5 1.5a.75.75 0 1 0 .75.75.75.75 0 0 0-.75-.75zM12 7a5 5 0 1 0 5 5 5 5 0 0 0-5-5zm0 2a3 3 0 1 1-3 3 3 3 0 0 1 3-3z"/>
+                        </svg>
+                        <span class="social-text">@bakemeup_mx</span>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+                <p>
+                    © 2026 Bake Me Up · Hecho con cariño en Puebla
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

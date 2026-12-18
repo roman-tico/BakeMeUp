@@ -1,0 +1,35 @@
+/* Página 404 */
+.no-encontrada {
+    margin-top: 116px;
+    padding: 80px 0 90px;
+    text-align: center;
+    background-color: #fdfbf7;
+}
+
+.no-encontrada-ilustracion {
+    width: 160px;
+    height: auto;
+    margin: 0 auto 10px;
+    display: block;
+}
+
+.no-encontrada p {
+    max-width: 520px;
+    margin: 0 auto;
+    font-size: 19px;
+}
+
+.no-encontrada-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 32px;
+}
+
+@media (max-width: 768px) {
+    .no-encontrada {
+        margin-top: 76px;
+        padding: 56px 0 64px;
+    }
+}

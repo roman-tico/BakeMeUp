@@ -6,6 +6,8 @@
     "node": ">=20"
   },
   "scripts": {
+    "start": "node tools/servidor-local.mjs",
+    "css": "node tools/estilos-en-linea.mjs",
     "test": "node --test tests/site.test.mjs"
   }
 }
