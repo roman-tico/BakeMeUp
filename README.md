@@ -58,20 +58,17 @@ El encabezado y el pie son HTML estático repetido en cada página, para que Goo
 
 Para ver el sitio igual que en producción, levanta un servidor local ligero:
 
-### Método 1: Python (Para Mac/Linux o Windows con Python instalado)
-1. Abre tu terminal (Símbolo del sistema, PowerShell, Terminal de MacOS).
-2. Navega con el comando `cd` hasta la carpeta donde descargaste este repositorio.
-3. Ejecuta el comando mágico:
+1. Instala Node 20 o superior (no hace falta nada más).
+2. Abre una terminal en la carpeta del repositorio.
+3. Ejecuta:
    ```bash
-   python -m http.server 8080
+   npm start
    ```
-4. Abre tu navegador favorito y escribe: `http://localhost:8080`.
+4. Abre `http://localhost:8080`.
 
-### Método 2: VS Code (La forma más visual)
-1. Descarga el editor **Visual Studio Code**.
-2. Instala la extensión llamada **"Live Server"** (de Ritwick Dey).
-3. Abre la carpeta de este proyecto en VS Code.
-4. Haz clic derecho sobre el archivo `index.html` y selecciona **"Open with Live Server"**. Se abrirá una ventana automática en tu navegador.
+Este servidor imita a Cloudflare: abre `/menu` sin `.html` y muestra `404.html` en las direcciones que no existen. `python -m http.server` y Live Server no entienden `/menu`, así que los enlaces del sitio fallan con ellos.
+
+**Estilos:** se editan en `assets/css/` y después se corre `npm run css`, que copia el CSS dentro de cada página para que se vea bien aunque la conexión sea mala. Antes de subir cambios, corre `npm test`.
 
 ---
 

@@ -40,8 +40,9 @@ Los documentos internos (personal, contratos, cartas, recibos, datos fiscales, p
 * **Dominio en producción:** `https://bakemeup.mx`
 * **Repositorio:** `https://github.com/roman-tico/BakeMeUp.git`
 * **Hosting y DNS:** Cloudflare, que publica la rama `main` en cada push. Sirve las páginas sin `.html` (`/menu.html` redirige a `/menu`)
-* **Arquitectura:** HTML5, CSS3 modular (`assets/css/`) y JavaScript sin dependencias (`assets/js/`).
-* **Servidor local:** `python -m http.server 8080 --bind 127.0.0.1` y abrir `http://localhost:8080/`
+* **Arquitectura:** HTML5, CSS3 modular (`assets/css/`) y JavaScript sin dependencias (`assets/js/`). El CSS se copia dentro de cada página con `npm run css`.
+* **Servidor local:** `npm start` y abrir `http://localhost:8080/`. Imita a Cloudflare: sirve `/menu` sin `.html` y muestra `404.html` en lo que no existe. `python -m http.server` ya no sirve, porque no entiende `/menu`.
+* **Caché:** `_headers` le dice a Cloudflare cuánto guardar cada tipo de archivo.
 
 ---
 
@@ -58,6 +59,8 @@ Aplican a cualquier persona o IA que cambie este sitio. La lista de qué actuali
 7. **Página nueva:** un solo `h1`, título de hasta 60 caracteres, descripción de hasta 160, canonical, Open Graph, JSON-LD y su URL en `sitemap.xml`.
 8. **Imágenes:** formato webp, máximo 1600 px de ancho y 300 KB, con `alt`, `width` y `height`.
 9. **`AGENTS.md`, `GEMINI.md` y `CLAUDE.md` tienen el mismo contenido.** Al editar uno, copiarlo a los otros dos. `.cursorrules` y `.github/copilot-instructions.md` son un resumen, también iguales entre sí.
+10. **Los estilos se editan en `assets/css/` y después se corre `npm run css`.** Ese comando copia el CSS dentro de cada página, entre `<!-- ESTILOS -->` y `<!-- /ESTILOS -->`. No editar ese bloque a mano: las pruebas fallan si no coincide con `assets/css/`.
+11. **Rutas desde la raíz:** `/assets/...` para archivos y `/`, `/menu`, `/custom-cake`, `/club`, `/about` para páginas. Nunca rutas relativas (`assets/...`, `menu.html`): Cloudflare responde cualquier dirección con una página y una ruta relativa se rompe en direcciones como `/menu/`.
 
 ---
 
@@ -79,11 +82,16 @@ SEO es aparecer en Google; GEO es que asistentes como ChatGPT, Gemini o Claude e
 | `llms.txt` | Resumen corto del negocio para asistentes de IA |
 | `_config.yml` | Excluye los archivos de trabajo, pero solo en GitHub Pages. El sitio está en Cloudflare, que lo ignora: **esos archivos sí son públicos** |
 | Imágenes comprimidas y con medidas | Carga más rápida y sin saltos de contenido |
+| CSS dentro de cada página (`npm run css`) y precarga de las dos fuentes | La página se ve con su diseño aunque la conexión sea mala: antes, si el CSS no llegaba, se veía sin estilo |
+| Rutas desde la raíz y `404.html` con `noindex` | Las direcciones que no existen ya no muestran el inicio sin estilos ni crean copias del sitio para Google |
+| Logos en webp a su tamaño de uso, favicon ligero y logo del pie con carga diferida | El inicio bajó de 587 KB a 361 KB y el menú de 368 KB a 160 KB |
+| `_headers` con caché por tipo de archivo | Las visitas repetidas casi no descargan nada |
 
 ---
 
 ## 📌 Pendiente (fuera del código)
 
+- [ ] Cloudflare: regla de redirección de `www.bakemeup.mx` a `bakemeup.mx` (Rules → Redirect Rules, 301). Hoy `www` responde con una copia del sitio. No se puede hacer desde `_redirects`.
 - [ ] Perfil de Empresa de Google: completar y mantener al día horario, fotos, menú y categoría.
 - [ ] Bing Places y Apple Business Connect.
 - [ ] Google Search Console y Bing Webmaster Tools: dar de alta el sitio y enviar `sitemap.xml`.

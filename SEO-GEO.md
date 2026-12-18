@@ -44,12 +44,14 @@ Los dos dependen de lo mismo: información clara, en texto, **actualizada e idé
 - [ ] Su URL en `sitemap.xml`, con `lastmod`
 - [ ] Su enlace en `llms.txt`
 - [ ] El mismo encabezado y pie que las demás; si va en la navegación, agregarla en todas
+- [ ] Rutas desde la raíz (`/assets/...`, `/menu`) y `npm run css` para que traiga sus estilos dentro
 
 ### Fotos nuevas
 
 - [ ] Formato webp, menos de 300 KB y máximo 1600 px de ancho
 - [ ] `alt` en español que describa lo que se ve ("Pastel de vainilla con flores rosas"), no "imagen1". Si es solo decorativa, `alt=""`
 - [ ] `width` y `height`
+- [ ] Fuera de la primera pantalla, `loading="lazy"` y `decoding="async"`
 
 ### Promociones y productos de temporada
 

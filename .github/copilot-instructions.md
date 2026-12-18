@@ -16,4 +16,7 @@ Reglas clave:
 8. Imágenes: webp, menos de 300 KB, con `alt` en español, `width` y `height`.
 9. No inventes datos del negocio: pregunta.
 10. El repositorio es público: nunca guardes documentos internos ni datos personales.
-11. Dile a la persona qué falta actualizar fuera del código (Google, Bing, Apple, Instagram, Rappi).
+11. Estilos: edita `assets/css/` y corre `npm run css`, que los copia dentro de cada página. No edites el bloque `<!-- ESTILOS -->` a mano.
+12. Rutas siempre desde la raíz: `/assets/...`, `/menu`. Nunca relativas.
+13. Servidor local: `npm start` (no `python -m http.server`).
+14. Dile a la persona qué falta actualizar fuera del código (Google, Bing, Apple, Instagram, Rappi).
